@@ -1,121 +1,1114 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Amit Hasan | Full Stack Developer</title>
-<link rel="preload" as="image" href="amit.webp">
-<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:Manrope,sans-serif;background:#fff;color:#0d0d0d;overflow-x:clip}a{color:inherit;text-decoration:none}
-nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:#fffffff0}
-nav div{display:flex;gap:28px;align-items:center}nav a.on{border-bottom:1px solid}
-.btn{display:inline-block;border:1px solid #ccc;border-radius:6px;padding:10px 20px;font-weight:600;font-size:14px;background:#fff}.dark{background:#111;color:#fff;border-color:#111}
-.hero{position:relative;height:100svh;min-height:600px;overflow:hidden}
-.ghost,h1{position:absolute;width:100%;text-align:center;font-family:Michroma,sans-serif;font-weight:400;line-height:1.1;-webkit-text-stroke:.025em currentColor}
-.ghost{top:12%;font-size:17vw;color:#f5f5f5;white-space:nowrap;display:flex;flex-direction:column;align-items:center}
-h1{top:30%;font-size:8vw;z-index:1}
-.me{position:absolute;bottom:0;left:50%;translate:-50%;height:68%;max-width:none;z-index:3;animation:up .9s ease both}
-@keyframes up{from{opacity:0;transform:translateY(40px)}}
-.who{position:absolute;left:5vw;top:62%;z-index:4}.who h2{font:20px Michroma,sans-serif;margin-bottom:16px}
-.marq{position:absolute;bottom:9%;width:100%;z-index:2;overflow:hidden}
-.row{display:flex;width:max-content;animation:run 30s linear infinite}.row+.row{animation-direction:reverse;margin-top:10px}
-.row span{border:1px solid #ddd;border-radius:30px;padding:7px 18px;margin-right:12px;font-size:14px;background:#fff}
-@keyframes run{to{transform:translateX(-50%)}}
-#about{padding:110px 5vw;max-width:900px;font-size:clamp(20px,2.4vw,30px);line-height:1.6}
-#projects{padding:100px 5vw}#projects>h2,#contact h2{font-size:clamp(34px,5vw,64px);margin-bottom:40px}
-.card{position:sticky;max-width:1000px;margin:0 auto 12vh;min-height:420px;border-radius:14px;padding:36px;color:#fff;box-shadow:0 12px 40px #0005;display:flex;flex-direction:column;gap:20px;justify-content:space-between}
-.card h3{font-size:clamp(28px,4vw,48px)}.card p{max-width:60ch;font-size:18px;line-height:1.6}.card .btn{color:#111;margin-right:8px}
-#contact{background:#0b0b0d;color:#fff;padding:90px 5vw}#contact .btn{color:#111;margin:0 8px 8px 0}
-@media(max-width:800px){nav .acts{display:none}nav div{gap:18px;font-size:14px}.ghost{top:16%}h1{top:18%;font-size:9.5vw}.me{height:52%}.who{top:31%;width:100%;left:0;text-align:center}.marq{bottom:3%}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-nav .acts{gap:20px;color:#666}.acts .btn{color:#111}.acts .dark{color:#fff}.ic{display:flex;background:none;border:0;color:inherit;cursor:pointer}
-@media(max-width:1000px){nav{flex-direction:column;gap:12px;padding:12px 4vw}nav .acts{display:flex;gap:14px}.acts .btn{padding:7px 12px}}
-.row span{display:flex;align-items:center;gap:8px;font-weight:600}
-.stage{position:relative;height:220svh}#about{position:absolute;top:100svh}.hero{position:sticky;top:0}
-.me{bottom:7%;height:64%}
-.floor{position:absolute;z-index:4;bottom:7%;left:27%;width:46%;height:1px;background:linear-gradient(90deg,transparent,#bbb 20%,#999 50%,#bbb 80%,transparent);box-shadow:0 6px 18px 2px #0000001f}
-.marq{bottom:17%}
-.bio{position:absolute;z-index:6;right:3.5vw;top:20%;width:min(370px,90vw);max-height:68%;overflow-y:auto;padding:32px;border:1px solid #e8e8e8;border-radius:20px;background:#fff;box-shadow:0 20px 60px #0000001f;line-height:1.8;translate:0 100svh;visibility:hidden}
-.bio p+p{margin-top:16px}
-@media(max-width:800px){.me{height:50%}.floor{left:5%;width:90%}.marq{bottom:11%}.bio{right:5vw;top:auto;bottom:3%;max-height:48%;padding:22px;font-size:14px}}
-.story{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center;padding:100px 7vw;color:#0d0d0d;background:#fff}
-.story h2{font-size:clamp(36px,4.5vw,58px);margin-bottom:32px}.story p{color:#555;line-height:1.75;margin-bottom:20px;max-width:62ch}
-.story ul{list-style:none;border-left:1px solid #ddd;margin-top:36px}.story li{position:relative;padding:0 0 26px 24px;display:flex;flex-direction:column;gap:3px;color:#555}
-.story li::before{content:"";position:absolute;left:-5px;top:5px;width:9px;height:9px;border-radius:50%;background:#111}.story li b{color:#111;font-size:18px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stats div{border:1px solid #e8e8e8;border-radius:18px;background:#fff;box-shadow:0 12px 36px #0000000f;padding:26px;min-height:155px;color:#555;font-size:14px}.stats b{display:block;color:#111;font-size:42px;margin-bottom:6px}
-@media(max-width:800px){.story{grid-template-columns:1fr;gap:20px}}
-.card{will-change:rotate,translate,scale}.row{will-change:transform}.bio{transition:translate .45s cubic-bezier(.22,1,.36,1)}
-#projects .card{max-width:900px;min-height:0;padding:26px;justify-content:flex-start;gap:20px;border:2px solid #ffffffcc;box-shadow:0 20px 60px #0007}
-.card header{display:flex;align-items:center;gap:18px}.card header em{font-style:normal;font-weight:800;font-size:48px;line-height:1;opacity:.85}.card header h3{font-size:22px}
-.card .body{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:start}.card .shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px}
-.card .body p{font-size:15px;line-height:1.65}.card ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 20px}.card li{font-size:12px;padding:6px 12px;border-radius:20px;background:#ffffff1c}
-@media(max-width:800px){#projects .card{padding:18px}.card .body{grid-template-columns:1fr}.card header em{font-size:34px}.card .body p{font-size:14px}}
-.stage{height:300svh}.hero{z-index:0}.story{position:relative;z-index:7;margin-top:-100svh;min-height:100svh;border-radius:28px 28px 0 0;box-shadow:0 -20px 60px #00000024}
-#projects{position:relative;isolation:isolate;background:radial-gradient(circle at 12% 18%,#b9d4ff80,transparent 32%),radial-gradient(circle at 88% 45%,#e3c8ff73,transparent 30%),radial-gradient(circle at 20% 80%,#bff0e473,transparent 32%),#fff}
-#projects .card{background:linear-gradient(135deg,#ffffffb8,#ffffff70 45%,#ffffff9e)!important;color:#111;-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);border:1px solid #fff;border-radius:30px;box-shadow:0 24px 60px #1e2a5026,inset 0 1px 1px #fff,inset 0 -12px 30px #ffffff80,0 0 0 1px #0000000d;overflow:hidden}
-#projects .card::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,#ffffffb3 48%,transparent 60%) 120% 0/250% 100%;transition:background-position .9s ease}
-#projects .card:hover::before{background-position:-20% 0}
-.card li{background:#ffffffa6;border:1px solid #0000000f}.card .shot img{border:1px solid #fff;box-shadow:0 10px 30px #00000024;border-radius:18px}
-#projects .card .btn{background:#111;color:#fff;border-color:#111;border-radius:30px}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#projects .card{background:#f6f7fb!important}}
-#projects{background:#fff}#projects .card{background:#fff!important;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid #e6e6e6;box-shadow:0 18px 50px #0000001a}#projects .card::before{display:none}.card li{background:#f4f4f4}
-.cwrap{display:flex;justify-content:space-between;align-items:flex-start;gap:56px;flex-wrap:wrap;max-width:1300px;margin:0 auto}.cleft{max-width:460px}
-.cnav{display:grid;grid-template-columns:repeat(4,auto);gap:28px 56px}.cnav h4{font:500 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:#ffffff73;margin-bottom:22px}
-.cnav a{display:block;color:#fff;margin-bottom:14px;font-size:15px;opacity:.92}.cnav a:hover{opacity:1;text-decoration:underline}
-.copy{max-width:1300px;margin:56px auto 0;padding-top:24px;border-top:1px solid #ffffff1f;color:#ffffff73;font-size:13px}
-@media(max-width:800px){.cwrap{gap:36px}.cnav{grid-template-columns:1fr 1fr;gap:32px}}
-.about-m{display:none}
-@media(max-width:800px){.stage{height:auto}.stage #about{display:none}.hero{position:relative;height:100svh}.bio{display:none}
-.about-m{display:block;padding:80px 6vw 60px;background:#fff}.about-m h2{font-size:clamp(32px,9vw,44px);margin-bottom:24px}.about-m p{font-size:16px;line-height:1.8;color:#333}.about-m p+p{margin-top:16px}
-.story{margin-top:0;border-radius:0;box-shadow:none;min-height:0}}
-.me{left:0;right:0;margin:0 auto;translate:none;width:auto;aspect-ratio:1054/1104}
-</style></head><body>
-<nav><div><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a></div>
-<div class="acts"><a class="ic" href="https://github.com/Amit-hasan7" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5a4.6 4.6 0 0 0-1-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.8 0C6.2 2.3 5.1 2.6 5.1 2.6A4.2 4.2 0 0 0 5 5.8 4.6 4.6 0 0 0 4 9c0 3.5 3 5.5 6 5.5a4.8 4.8 0 0 0-1 3.5v4"/><path d="M9 18c-4.5 2-5-2-7-2"/></svg></a><a class="ic" href="https://www.linkedin.com/in/amit-hassan-93893a217/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a class="ic" href="mailto:amithassan58296v@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a><button class="ic" id="share" aria-label="Share"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button><a class="btn" href="https://wa.me/8801873395984" target="_blank" rel="noopener">Connect</a><a class="btn dark" href="resume.pdf" download>Get Resume</a></div></nav>
-<div class="stage" id="home"><i id="about"></i><header class="hero">
-<div class="ghost" aria-hidden="true"><span>FULL</span><span>STACK DEV</span></div>
-<h1>FULL STACK<br>DEVELOPER</h1>
-<div class="who"><h2>AMIT HASAN</h2><a class="btn dark" href="#projects">View projects</a> <a class="btn" href="#contact">Connect</a></div>
-<div class="marq"><div class="row"></div><div class="row"></div></div>
-<div class="floor"></div>
-<img class="me" src="amit.webp" alt="Amit Hasan" width="1054" height="1104" fetchpriority="high" decoding="async">
-<aside class="bio" tabindex="0" aria-label="About Amit">
-<p>I’m Amit Hasan, a full stack developer. I build web apps with React.js, Next.js, Node.js, REST APIs and Supabase, from the interface to the data behind it.</p>
-<p>My projects include a rider gallery with user login, a private photo gallery, a bilingual website for the youth platform Tarunnya 360, and a shoppable runway demo.</p>
-<p>I care about clear layouts, pages that work well on phones and desktops, and features people can use without instructions.</p>
-<p>Have a project or an idea? Press Connect to message me on WhatsApp.</p>
-</aside>
-</header></div>
-<!-- Verify every number, job and date below before publishing -->
-<section class="about-m" id="about-m"><h2>About</h2></section>
-<section class="story"><div><h2>Less, but better.</h2><p>I’ve spent the last two years designing and building digital products, from early-stage prototypes to interfaces used by hundreds of thousands of people. My work sits at the intersection of design restraint and engineering discipline.</p><p>I care about type that sets correctly, motion that explains rather than decorates, and code that the next person can actually read. If something can be removed without losing meaning, it gets removed.</p><ul><li><small>2024 – Now</small><b>Senior Front-end Engineer</b><span>Freelance, Remote</span></li><li><small>2023 – 2024</small><b>Product Designer &amp; Developer</b><span>Northwind Studio, Dhaka</span></li></ul></div><div class="stats"><div><b>3+</b>Years designing &amp; shipping</div><div><b>40+</b>Products launched</div><div><b>98</b>Average Lighthouse score</div><div><b>12</b>Countries worked with</div></div></section>
-<section id="projects"><h2>Projects</h2></section>
-<footer id="contact"><div class="cwrap"><div class="cleft"><h2>Let’s work together</h2>
-<a class="btn" href="mailto:amithassan58296v@gmail.com">Email me</a><a class="btn" href="https://wa.me/8801873395984" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/amit-hassan-93893a217/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Amit-hasan7" target="_blank" rel="noopener">GitHub</a></div><div class="cnav" role="navigation" aria-label="Footer"><div><h4>Work</h4><a href="#projects">Projects</a></div><div><h4>Elsewhere</h4><a href="https://github.com/Amit-hasan7" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/amit-hassan-93893a217/" target="_blank" rel="noopener">LinkedIn</a></div><div><h4>Contact</h4><a href="mailto:amithassan58296v@gmail.com">Email</a><a href="https://wa.me/8801873395984" target="_blank" rel="noopener">WhatsApp</a></div><div><h4>Details</h4><a href="#about">About</a><a href="#home">Back to top</a></div></div></div><p class="copy">© 2026 Amit Hasan. All rights reserved.</p></footer>
-<script>
-// [name, description, tech, live link, color]
-const projects=[
-['Jersey Shop','An online jersey store for club and country kits, with delivery across Bangladesh, bKash payments or cash on delivery, customer accounts and an admin dashboard.','React.js, Supabase, bKash, Vercel','https://jersey-shop-nine-lovat.vercel.app','#0b3d2c'],
-['TakeOff','A rider gallery where people log in, add their bike and share its story.','HTML, CSS, JavaScript, Supabase','https://bro-z-psi.vercel.app','#17171a'],
-['Tarunnya 360','Bilingual website for a youth empowerment platform in Bangladesh, with events, programs, partners and a join form.','Responsive web, English and Bangla','https://tarunnya360.vercel.app','#0f3d66'],
-['My Gallery','A private photo gallery with drag-and-drop upload. Each user sees only their own photos.','Web app, image upload','https://my-gallery-coral.vercel.app','#4b2a73'],
-['Try the Look','A shoppable runway demo: browse styled looks, tap a pin to see each piece and build a shortlist.','E-commerce front end','https://e-commerce22353.netlify.app','#7a1f2b']];
-const $=s=>document.querySelector(s);
-const icons={"React.js": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZyBmaWxsPSIjNjFEQUZCIj48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSIxMS40Ii8+PHBhdGggZD0iTTEwNy4zIDQ1LjJjLTIuMi0uOC00LjUtMS42LTYuOS0yLjMuNi0yLjQgMS4xLTQuOCAxLjUtNy4xIDIuMS0xMy4yLS4yLTIyLjUtNi42LTI2LjEtMS45LTEuMS00LTEuNi02LjQtMS42LTcgMC0xNS45IDUuMi0yNC45IDEzLjktOS04LjctMTcuOS0xMy45LTI0LjktMTMuOS0yLjQgMC00LjUuNS02LjQgMS42LTYuNCAzLjctOC43IDEzLTYuNiAyNi4xLjQgMi4zLjkgNC43IDEuNSA3LjEtMi40LjctNC43IDEuNC02LjkgMi4zQzguMiA1MCAxLjQgNTYuNiAxLjQgNjRzNi45IDE0IDE5LjMgMTguOGMyLjIuOCA0LjUgMS42IDYuOSAyLjMtLjYgMi40LTEuMSA0LjgtMS41IDcuMS0yLjEgMTMuMi4yIDIyLjUgNi42IDI2LjEgMS45IDEuMSA0IDEuNiA2LjQgMS42IDcuMSAwIDE2LTUuMiAyNC45LTEzLjkgOSA4LjcgMTcuOSAxMy45IDI0LjkgMTMuOSAyLjQgMCA0LjUtLjUgNi40LTEuNiA2LjQtMy43IDguNy0xMyA2LjYtMjYuMS0uNC0yLjMtLjktNC43LTEuNS03LjEgMi40LS43IDQuNy0xLjQgNi45LTIuMyAxMi41LTQuOCAxOS4zLTExLjQgMTkuMy0xOC44cy02LjgtMTQtMTkuMy0xOC44ek05Mi41IDE0LjdjNC4xIDIuNCA1LjUgOS44IDMuOCAyMC4zLS4zIDIuMS0uOCA0LjMtMS40IDYuNi01LjItMS4yLTEwLjctMi0xNi41LTIuNS0zLjQtNC44LTYuOS05LjEtMTAuNC0xMyA3LjQtNy4zIDE0LjktMTIuMyAyMS0xMi4zIDEuMyAwIDIuNS4zIDMuNS45ek04MS4zIDc0Yy0xLjggMy4yLTMuOSA2LjQtNi4xIDkuNi0zLjcuMy03LjQuNC0xMS4yLjQtMy45IDAtNy42LS4xLTExLjItLjQtMi4yLTMuMi00LjItNi40LTYtOS42LTEuOS0zLjMtMy43LTYuNy01LjMtMTAgMS42LTMuMyAzLjQtNi43IDUuMy0xMCAxLjgtMy4yIDMuOS02LjQgNi4xLTkuNiAzLjctLjMgNy40LS40IDExLjItLjQgMy45IDAgNy42LjEgMTEuMi40IDIuMiAzLjIgNC4yIDYuNCA2IDkuNiAxLjkgMy4zIDMuNyA2LjcgNS4zIDEwLTEuNyAzLjMtMy40IDYuNi01LjMgMTB6bTguMy0zLjNjMS41IDMuNSAyLjcgNi45IDMuOCAxMC4zLTMuNC44LTcgMS40LTEwLjggMS45IDEuMi0xLjkgMi41LTMuOSAzLjYtNiAxLjItMi4xIDIuMy00LjIgMy40LTYuMnpNNjQgOTcuOGMtMi40LTIuNi00LjctNS40LTYuOS04LjMgMi4zLjEgNC42LjIgNi45LjIgMi4zIDAgNC42LS4xIDYuOS0uMi0yLjIgMi45LTQuNSA1LjctNi45IDguM3ptLTE4LjYtMTVjLTMuOC0uNS03LjQtMS4xLTEwLjgtMS45IDEuMS0zLjMgMi4zLTYuOCAzLjgtMTAuMyAxLjEgMiAyLjIgNC4xIDMuNCA2LjEgMS4yIDIuMiAyLjQgNC4xIDMuNiA2LjF6bS03LTI1LjVjLTEuNS0zLjUtMi43LTYuOS0zLjgtMTAuMyAzLjQtLjggNy0xLjQgMTAuOC0xLjktMS4yIDEuOS0yLjUgMy45LTMuNiA2LTEuMiAyLjEtMi4zIDQuMi0zLjQgNi4yek02NCAzMC4yYzIuNCAyLjYgNC43IDUuNCA2LjkgOC4zLTIuMy0uMS00LjYtLjItNi45LS4yLTIuMyAwLTQuNi4xLTYuOS4yIDIuMi0yLjkgNC41LTUuNyA2LjktOC4zem0yMi4yIDIxbC0zLjYtNmMzLjguNSA3LjQgMS4xIDEwLjggMS45LTEuMSAzLjMtMi4zIDYuOC0zLjggMTAuMy0xLjEtMi4xLTIuMi00LjItMy40LTYuMnpNMzEuNyAzNWMtMS43LTEwLjUtLjMtMTcuOSAzLjgtMjAuMyAxLS42IDIuMi0uOSAzLjUtLjkgNiAwIDEzLjUgNC45IDIxIDEyLjMtMy41IDMuOC03IDguMi0xMC40IDEzLTUuOC41LTExLjMgMS40LTE2LjUgMi41LS42LTIuMy0xLTQuNS0xLjQtNi42ek03IDY0YzAtNC43IDUuNy05LjcgMTUuNy0xMy40IDItLjggNC4yLTEuNSA2LjQtMi4xIDEuNiA1IDMuNiAxMC4zIDYgMTUuNi0yLjQgNS4zLTQuNSAxMC41LTYgMTUuNUMxNS4zIDc1LjYgNyA2OS42IDcgNjR6bTI4LjUgNDkuM2MtNC4xLTIuNC01LjUtOS44LTMuOC0yMC4zLjMtMi4xLjgtNC4zIDEuNC02LjYgNS4yIDEuMiAxMC43IDIgMTYuNSAyLjUgMy40IDQuOCA2LjkgOS4xIDEwLjQgMTMtNy40IDcuMy0xNC45IDEyLjMtMjEgMTIuMy0xLjMgMC0yLjUtLjMtMy41LS45ek05Ni4zIDkzYzEuNyAxMC41LjMgMTcuOS0zLjggMjAuMy0xIC42LTIuMi45LTMuNS45LTYgMC0xMy41LTQuOS0yMS0xMi4zIDMuNS0zLjggNy04LjIgMTAuNC0xMyA1LjgtLjUgMTEuMy0xLjQgMTYuNS0yLjUuNiAyLjMgMSA0LjUgMS40IDYuNnptOS0xNS42Yy0yIC44LTQuMiAxLjUtNi40IDIuMS0xLjYtNS0zLjYtMTAuMy02LTE1LjYgMi40LTUuMyA0LjUtMTAuNSA2LTE1LjUgMTMuOCA0IDIyLjEgMTAgMjIuMSAxNS42IDAgNC43LTUuOCA5LjctMTUuNyAxMy40eiIvPjwvZz48L3N2Zz4=", "Next.js": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2NCIvPjxwYXRoIGZpbGw9InVybCgjYSkiIGQ9Ik0xMDYuMzE3IDExMi4wMTQgNDkuMTY3IDM4LjRIMzguNHY1MS4xNzloOC42MTR2LTQwLjI0bDUyLjU0IDY3Ljg4NGE2NC4yMTYgNjQuMjE2IDAgMCAwIDYuNzYzLTUuMjA5eiIvPjxwYXRoIGZpbGw9InVybCgjYikiIGQ9Ik04MS43NzggMzguNGg4LjUzM3Y1MS4yaC04LjUzM3oiLz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIxMDkiIHgyPSIxNDQuNSIgeTE9IjExNi41IiB5Mj0iMTYwLjUiIGdyYWRpZW50VHJhbnNmb3JtPSJzY2FsZSguNzExMTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgxPSIxMjEiIHgyPSIxMjAuNzk5IiB5MT0iNTQiIHkyPSIxMDYuODc1IiBncmFkaWVudFRyYW5zZm9ybT0ic2NhbGUoLjcxMTExKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPgo=", "Node.js": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSJ1cmwoI2EpIiBkPSJNNjYuOTU4LjgyNWE2LjA3IDYuMDcgMCAwIDAtNi4wMzUgMEwxMS4xMDMgMjkuNzZjLTEuODk1IDEuMDcyLTIuOTYgMy4wOTUtMi45NiA1LjI0djU3Ljk4OGMwIDIuMTQzIDEuMTgzIDQuMTY3IDIuOTU4IDUuMjRsNDkuODIgMjguOTM0YTYuMDcgNi4wNyAwIDAgMCA2LjAzNiAwbDQ5LjgyLTI4LjkzNWMxLjg5NC0xLjA3MiAyLjk1OC0zLjA5NiAyLjk1OC01LjI0VjM1YzAtMi4xNDQtMS4xODMtNC4xNjctMi45NTgtNS4yNHoiLz48cGF0aCBmaWxsPSJ1cmwoI2IpIiBkPSJNMTE2Ljg5NyAyOS43NiA2Ni44NDEuODI1QTguMTYxIDguMTYxIDAgMCAwIDY1LjMwMi4yM0w5LjIxIDk2Ljc5OGE2LjI1MSA2LjI1MSAwIDAgMCAxLjY1NyAxLjQzbDUwLjA1NyAyOC45MzRjMS40Mi44MzMgMy4wNzYgMS4wNzIgNC42MTUuNTk1bDUyLjY2LTk2LjkyNWEzLjcwMiAzLjcwMiAwIDAgMC0xLjMwMi0xLjA3MnoiLz48cGF0aCBmaWxsPSJ1cmwoI2MpIiBkPSJNMTE2Ljg5OCA5OC4yMjVjMS40Mi0uODMzIDIuNDg1LTIuMjYyIDIuOTU4LTMuODFMNjUuMDY2LjEwOGMtMS40Mi0uMjM4LTIuOTU5LS4xMTktNC4yNi43MTVMMTEuMTA0IDI5LjYzOWw1My42MDYgOTguMzU1Yy43MS0uMTIgMS41NC0uMzU4IDIuMjUtLjcxNXoiLz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIzNC41MTMiIHgyPSIyNy4xNTciIHkxPSIxNS41MzUiIHkyPSIzMC40NDgiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyOS4yNDIgLTczLjcxNSkgc2NhbGUoNi4xODUyMykiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjM0Y4NzNGIi8+PHN0b3Agb2Zmc2V0PSIuMzMiIHN0b3AtY29sb3I9IiMzRjhCM0QiLz48c3RvcCBvZmZzZXQ9Ii42MzciIHN0b3AtY29sb3I9IiMzRTk2MzgiLz48c3RvcCBvZmZzZXQ9Ii45MzQiIHN0b3AtY29sb3I9IiMzREE5MkUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzREFFMkIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDE9IjMwLjAwOSIgeDI9IjUwLjUzMyIgeTE9IjIzLjM1OSIgeTI9IjguMjg4IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKC0xMjkuMjQyIC03My43MTUpIHNjYWxlKDYuMTg1MjMpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMTM4IiBzdG9wLWNvbG9yPSIjM0Y4NzNGIi8+PHN0b3Agb2Zmc2V0PSIuNDAyIiBzdG9wLWNvbG9yPSIjNTJBMDQ0Ii8+PHN0b3Agb2Zmc2V0PSIuNzEzIiBzdG9wLWNvbG9yPSIjNjRCNzQ5Ii8+PHN0b3Agb2Zmc2V0PSIuOTA4IiBzdG9wLWNvbG9yPSIjNkFCRjRCIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImMiIHgxPSIyMS45MTciIHgyPSI0MC41NTUiIHkxPSIyMi4yNjEiIHkyPSIyMi4yNjEiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyOS4yNDIgLTczLjcxNSkgc2NhbGUoNi4xODUyMykiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4wOTIiIHN0b3AtY29sb3I9IiM2QUJGNEIiLz48c3RvcCBvZmZzZXQ9Ii4yODciIHN0b3AtY29sb3I9IiM2NEI3NDkiLz48c3RvcCBvZmZzZXQ9Ii41OTgiIHN0b3AtY29sb3I9IiM1MkEwNDQiLz48c3RvcCBvZmZzZXQ9Ii44NjIiIHN0b3AtY29sb3I9IiMzRjg3M0YiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4K", "Supabase": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSI1My45NzQiIHgyPSI5NC4xNjMiIHkxPSI1NC45NzQiIHkyPSI3MS44MjkiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjkuMzg3IDYwLjA5Nikgc2NhbGUoMS4xNDM2KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzI0OTM2MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzNlY2Y4ZSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJiIiB4MT0iMzYuMTU2IiB4Mj0iNTQuNDg0IiB5MT0iMzAuNTc4IiB5Mj0iNjUuMDgxIiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDI5LjM4NyA2MC4wOTYpIHNjYWxlKDEuMTQzNikiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGZpbGw9InVybCgjYSkiIGQ9Ik0xMDIuMjQgMTg2LjIxYy0zLjI2NyA0LjExNy05LjkwNCAxLjg2Mi05Ljk3Ny0zLjM5N2wtMS4xNTYtNzYuOTA2aDUxLjcxNWM5LjM2NSAwIDE0LjU4NyAxMC44MTcgOC43NjMgMTguMTQ5eiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI3LjcyMiAtNjAuMzM4KSIvPjxwYXRoIGZpbGw9InVybCgjYikiIGZpbGwtb3BhY2l0eT0iLjIiIGQ9Ik0xMDIuMjQgMTg2LjIxYy0zLjI2NyA0LjExNy05LjkwNCAxLjg2Mi05Ljk3Ny0zLjM5N2wtMS4xNTYtNzYuOTA2aDUxLjcxNWM5LjM2NSAwIDE0LjU4NyAxMC44MTcgOC43NjMgMTguMTQ5eiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI3LjcyMiAtNjAuMzM4KSIvPjxwYXRoIGZpbGw9IiMzZWNmOGUiIGQ9Ik01My40ODQgMi4xMjhjMy4yNjctNC4xMTcgOS45MDUtMS44NjIgOS45NzcgMy4zOTZsLjUwOCA3Ni45MDdIMTIuOTAyYy05LjM2NSAwLTE0LjU4Ny0xMC44MTctOC43NjQtMTguMTQ5eiIvPjwvc3ZnPgo=", "HTML": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjRTQ0RDI2IiBkPSJNMTkuMDM3IDExMy44NzZMOS4wMzIgMS42NjFoMTA5LjkzNmwtMTAuMDE2IDExMi4xOTgtNDUuMDE5IDEyLjQ4eiIvPjxwYXRoIGZpbGw9IiNGMTY1MjkiIGQ9Ik02NCAxMTYuOGwzNi4zNzgtMTAuMDg2IDguNTU5LTk1Ljg3OEg2NHoiLz48cGF0aCBmaWxsPSIjRUJFQkVCIiBkPSJNNjQgNTIuNDU1SDQ1Ljc4OEw0NC41MyAzOC4zNjFINjRWMjQuNTk5SDI5LjQ4OWwuMzMgMy42OTIgMy4zODIgMzcuOTI3SDY0em0wIDM1Ljc0M2wtLjA2MS4wMTctMTUuMzI3LTQuMTQtLjk3OS0xMC45NzVIMzMuODE2bDEuOTI4IDIxLjYwOSAyOC4xOTMgNy44MjYuMDYzLS4wMTd6Ii8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTYzLjk1MiA1Mi40NTV2MTMuNzYzaDE2Ljk0N2wtMS41OTcgMTcuODQ5LTE1LjM1IDQuMTQzdjE0LjMxOWwyOC4yMTUtNy44Mi4yMDctMi4zMjUgMy4yMzQtMzYuMjMzLjMzNS0zLjY5NmgtMy43MDh6bTAtMjcuODU2djEzLjc2MmgzMy4yNDRsLjI3Ni0zLjA5Mi42MjgtNi45NzguMzI5LTMuNjkyeiIvPjwvc3ZnPg==", "CSS": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMTU3MkI2IiBkPSJNMTguODE0IDExNC4xMjNMOC43NiAxLjM1MmgxMTAuNDhsLTEwLjA2NCAxMTIuNzU0LTQ1LjI0MyAxMi41NDMtNDUuMTE5LTEyLjUyNnoiLz48cGF0aCBmaWxsPSIjMzNBOURDIiBkPSJNNjQuMDAxIDExNy4wNjJsMzYuNTU5LTEwLjEzNiA4LjYwMS05Ni4zNTRoLTQ1LjE2djEwNi40OXoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNjQuMDAxIDUxLjQyOWgxOC4zMDJsMS4yNjQtMTQuMTYzSDY0LjAwMVYyMy40MzVoMzQuNjgybC0uMzMyIDMuNzExLTMuNCAzOC4xMTRoLTMwLjk1VjUxLjQyOXoiLz48cGF0aCBmaWxsPSIjRUJFQkVCIiBkPSJNNjQuMDgzIDg3LjM0OWwtLjA2MS4wMTgtMTUuNDAzLTQuMTU5LS45ODUtMTEuMDMxSDMzLjc1MmwxLjkzNyAyMS43MTcgMjguMzMxIDcuODYzLjA2My0uMDE4di0xNC4zOXoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNODEuMTI3IDY0LjY3NWwtMS42NjYgMTguNTIyLTE1LjQyNiA0LjE2NHYxNC4zOWwyOC4zNTQtNy44NTguMjA4LTIuMzM3IDIuNDA2LTI2Ljg4MUg4MS4xMjd6Ii8+PHBhdGggZmlsbD0iI0VCRUJFQiIgZD0iTTY0LjA0OCAyMy40MzV2MTMuODMxSDMwLjY0bC0uMjc3LTMuMTA4LS42My03LjAxMi0uMzMxLTMuNzExaDM0LjY0NnptLS4wNDcgMjcuOTk2djEzLjgzMUg0OC43OTJsLS4yNzctMy4xMDgtLjYzMS03LjAxMi0uMzMtMy43MTFoMTYuNDQ3eiIvPjwvc3ZnPg==", "JavaScript": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjRjBEQjRGIiBkPSJNMS40MDggMS40MDhoMTI1LjE4NHYxMjUuMTg1SDEuNDA4eiIvPjxwYXRoIGZpbGw9IiMzMjMzMzAiIGQ9Ik0xMTYuMzQ3IDk2LjczNmMtLjkxNy01LjcxMS00LjY0MS0xMC41MDgtMTUuNjcyLTE0Ljk4MS0zLjgzMi0xLjc2MS04LjEwNC0zLjAyMi05LjM3Ny01LjkyNi0uNDUyLTEuNjktLjUxMi0yLjY0Mi0uMjI2LTMuNjY1LjgyMS0zLjMyIDQuNzg0LTQuMzU1IDcuOTI1LTMuNDAzIDIuMDIzLjY3OCAzLjkzOCAyLjIzNyA1LjA5MyA0LjcyNCA1LjQwMi0zLjQ5OCA1LjM5MS0zLjQ3NSA5LjE2My01Ljg3OS0xLjM4MS0yLjE0MS0yLjExOC0zLjEyOS0zLjAyMi00LjA0NS0zLjI0OS0zLjYyOS03LjY3Ni01LjQ5OC0xNC43NTYtNS4zNTVsLTMuNjg4LjQ3N2MtMy41MzQuODkzLTYuOTAyIDIuNzQ4LTguODc3IDUuMjM1LTUuOTI2IDYuNzI0LTQuMjM2IDE4LjQ5MiAyLjk3NSAyMy4zMzUgNy4xMDQgNS4zMzIgMTcuNTQgNi41NDUgMTguODczIDExLjUzMSAxLjI5NyA2LjEwNC00LjQ4NiA4LjA4LTEwLjIzNCA3LjM3OC00LjIzNi0uODgxLTYuNTkyLTMuMDM0LTkuMTM5LTYuOTQ5LTQuNjg4IDIuNzEzLTQuNjg4IDIuNzEzLTkuNTA4IDUuNDg1IDEuMTQzIDIuNDk5IDIuMzQ0IDMuNjMgNC4yNiA1Ljc5NSA5LjA2OCA5LjE5OCAzMS43NiA4Ljc0NiAzNS44My01LjE3Ni4xNjUtLjQ3OCAxLjI2MS0zLjY2Ni4zOC04LjU4MXpNNjkuNDYyIDU4Ljk0M0g1Ny43NTNsLS4wNDggMzAuMjcyYzAgNi40MzguMzMzIDEyLjM0LS43MTQgMTQuMTQ5LTEuNzEzIDMuNTU4LTYuMTUyIDMuMTE3LTguMTc1IDIuNDI3LTIuMDU5LTEuMDEyLTMuMTA2LTIuNDUxLTQuMzE5LTQuNDg1LS4zMzMtLjU4NC0uNTgzLTEuMDM2LS42NjctMS4wNzFsLTkuNTIgNS44M2MxLjU4MyAzLjI0OSAzLjkxNSA2LjA2OSA2LjkwMiA3LjkwMSA0LjQ2MiAyLjY3OCAxMC40NTkgMy40OTkgMTYuNzMxIDIuMDU5IDQuMDgyLTEuMTg5IDcuNjA0LTMuNjUyIDkuNDQ4LTcuNDAxIDIuNjY2LTQuOTE1IDIuMDk0LTEwLjg2NCAyLjA3LTE3LjQ0NC4wNi0xMC43MzUuMDAxLTIxLjQ2OC4wMDEtMzIuMjM3eiIvPjwvc3ZnPg==", "GitHub": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZyBmaWxsPSIjMTgxNjE2Ij48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTY0IDUuMTAzYy0zMy4zNDcgMC02MC4zODggMjcuMDM1LTYwLjM4OCA2MC4zODggMCAyNi42ODIgMTcuMzAzIDQ5LjMxNyA0MS4yOTcgNTcuMzAzIDMuMDE3LjU2IDQuMTI1LTEuMzEgNC4xMjUtMi45MDUgMC0xLjQ0LS4wNTYtNi4xOTctLjA4Mi0xMS4yNDMtMTYuOCAzLjY1My0yMC4zNDUtNy4xMjUtMjAuMzQ1LTcuMTI1LTIuNzQ3LTYuOTgtNi43MDUtOC44MzYtNi43MDUtOC44MzYtNS40OC0zLjc0OC40MTMtMy42Ny40MTMtMy42NyA2LjA2My40MjUgOS4yNTcgNi4yMjMgOS4yNTcgNi4yMjMgNS4zODYgOS4yMyAxNC4xMjcgNi41NjIgMTcuNTczIDUuMDIuNTQyLTMuOTAzIDIuMTA3LTYuNTY4IDMuODM0LTguMDc2LTEzLjQxMy0xLjUyNS0yNy41MTQtNi43MDQtMjcuNTE0LTI5Ljg0MyAwLTYuNTkzIDIuMzYtMTEuOTggNi4yMjMtMTYuMjEtLjYyOC0xLjUyLTIuNjk1LTcuNjYyLjU4NC0xNS45OCAwIDAgNS4wNy0xLjYyMyAxNi42MSA2LjE5QzUzLjcgMzUgNTguODY3IDM0LjMyNyA2NCAzNC4zMDRjNS4xMy4wMjMgMTAuMy42OTQgMTUuMTI3IDIuMDMzIDExLjUyNi03LjgxMyAxNi41OS02LjE5IDE2LjU5LTYuMTkgMy4yODcgOC4zMTcgMS4yMiAxNC40Ni41OTMgMTUuOTggMy44NzIgNC4yMyA2LjIxNSA5LjYxNyA2LjIxNSAxNi4yMSAwIDIzLjE5NC0xNC4xMjcgMjguMy0yNy41NzQgMjkuNzk2IDIuMTY3IDEuODc0IDQuMDk3IDUuNTUgNC4wOTcgMTEuMTgzIDAgOC4wOC0uMDcgMTQuNTgzLS4wNyAxNi41NzIgMCAxLjYwNyAxLjA4OCAzLjQ5IDQuMTQ4IDIuODk3IDIzLjk4LTcuOTk0IDQxLjI2My0zMC42MjIgNDEuMjYzLTU3LjI5NEMxMjQuMzg4IDMyLjE0IDk3LjM1IDUuMTA0IDY0IDUuMTA0eiIvPjxwYXRoIGQ9Ik0yNi40ODQgOTEuODA2Yy0uMTMzLjMtLjYwNS4zOS0xLjAzNS4xODUtLjQ0LS4xOTYtLjY4NS0uNjA1LS41NDMtLjkwNi4xMy0uMzEuNjAzLS4zOTUgMS4wNC0uMTg4LjQ0LjE5Ny42OS42MS41MzcuOTF6bTIuNDQ2IDIuNzI5Yy0uMjg3LjI2Ny0uODUuMTQzLTEuMjMyLS4yOC0uMzk2LS40Mi0uNDctLjk4My0uMTc3LTEuMjU0LjI5OC0uMjY2Ljg0NC0uMTQgMS4yNC4yOC4zOTQuNDI2LjQ3Mi45ODQuMTcgMS4yNTV6TTMxLjMxMiA5OC4wMTJjLS4zNy4yNTgtLjk3Ni4wMTctMS4zNS0uNTItLjM3LS41MzgtLjM3LTEuMTgzLjAxLTEuNDQuMzczLS4yNTguOTctLjAyNSAxLjM1LjUwNy4zNjguNTQ1LjM2OCAxLjE5LS4wMSAxLjQ1MnptMy4yNjEgMy4zNjFjLS4zMy4zNjUtMS4wMzYuMjY3LTEuNTUyLS4yMy0uNTI3LS40ODctLjY3NC0xLjE4LS4zNDMtMS41NDQuMzM2LS4zNjYgMS4wNDUtLjI2NCAxLjU2NC4yMy41MjcuNDg2LjY4NiAxLjE4LjMzMyAxLjU0M3ptNC41IDEuOTUxYy0uMTQ3LjQ3My0uODI1LjY4OC0xLjUxLjQ4Ni0uNjgzLS4yMDctMS4xMy0uNzYtLjk5LTEuMjM4LjE0LS40NzcuODIzLS43IDEuNTEyLS40ODUuNjgzLjIwNiAxLjEzLjc1Ni45ODggMS4yMzd6bTQuOTQzLjM2MWMuMDE3LjQ5OC0uNTYzLjkxLTEuMjguOTItLjcyMy4wMTctMS4zMDgtLjM4Ny0xLjMxNS0uODc3IDAtLjUwMy41NjgtLjkxIDEuMjktLjkyNC43MTctLjAxMyAxLjMwNi4zODcgMS4zMDYuODh6bTQuNTk4LS43ODJjLjA4Ni40ODUtLjQxMy45ODQtMS4xMjYgMS4xMTctLjcuMTMtMS4zNS0uMTcyLTEuNDQtLjY1My0uMDg2LS40OTguNDIyLS45OTcgMS4xMjItMS4xMjYuNzE0LS4xMjMgMS4zNTQuMTcgMS40NDQuNjYzem0wIDAiLz48L2c+PC9zdmc+", "REST API": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGE3ZjZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik04IDUgMiAxMmw2IDdNMTYgNWw2IDctNiA3TTE0IDRsLTQgMTYiLz48L3N2Zz4="};
-['React.js,Next.js,Node.js,REST API,Supabase','HTML,CSS,JavaScript,GitHub'].forEach((l,i)=>{const h=l.split(',').map(n=>`<span><img src="${icons[n]}" alt="" width="18" height="18">${n}</span>`).join('');document.querySelectorAll('.row')[i].innerHTML=h.repeat(8)});
-$('#projects').innerHTML+=projects.map((p,i)=>`<article class="card" style="background:${p[4]};top:${90+i*18}px"><header><em>0${i+1}</em><h3>${p[0]}</h3></header><div class="body"><a class="shot" href="${p[3]}" target="_blank" rel="noopener"><img src="p${i+1}.webp" alt="${p[0]} preview" loading="lazy"></a><div><p>${p[1]}</p><ul>${p[2].split(', ').map(t=>`<li>${t}</li>`).join('')}</ul><a class="btn" href="${p[3]}" target="_blank" rel="noopener">Open live site</a></div></div></article>`).join('');
-function move(){const p=Math.min(1,Math.max(0,scrollY/(innerHeight*.9))),b=document.querySelector('.bio');b.style.translate=`0 ${(1-p)*100}svh`;b.style.visibility=p>.02?'visible':'hidden';let c='home';document.querySelectorAll('[id]').forEach(s=>{if(s.getBoundingClientRect().top<200)c=s.id});if(c=='about-m')c='about';document.querySelectorAll('body>nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+c))}
-const cards=[...document.querySelectorAll('.card')],calm=matchMedia('(prefers-reduced-motion: reduce)').matches,now=cards.map(()=>0);
-function tilt(){cards.forEach((c,i)=>{const r=c.getBoundingClientRect(),y=parseFloat(c.style.translate.split(' ')[1])||0,top=r.top+r.height/2-c.offsetHeight/2-y,stick=parseFloat(getComputedStyle(c).top),goal=Math.min(1,Math.max(0,(top-stick)/(innerHeight-stick)));
-now[i]+=(goal-now[i])*.08;const t=now[i];
-c.style.rotate=`${(i%2?-1:1)*7*t}deg`;c.style.translate=`0 ${60*t}px`;c.style.scale=1-.06*t});requestAnimationFrame(tilt)}
-if(!calm)tilt();
-addEventListener('scroll',move);addEventListener('resize',move);move();
-$('#share').onclick=async e=>{const b=e.currentTarget;try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else{await navigator.clipboard.writeText(location.href);b.title='Link copied';b.textContent='Copied'}}catch(_){}};
-const nums=[...document.querySelectorAll('.stats b')].map(el=>({el,end:parseInt(el.textContent),plus:el.textContent.includes('+')?'+':''}));
-if(nums.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-const set=k=>nums.forEach(n=>n.el.textContent=Math.round(n.end*k)+n.plus);set(0);
-const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();let t0;
-requestAnimationFrame(function step(t){t0??=t;const k=Math.min(1,(t-t0)/1800);set(1-Math.pow(1-k,3));if(k<1)requestAnimationFrame(step)})},{threshold:.5});
-io.observe(document.querySelector('.stats'));}
-const bioEl=document.querySelector('.bio'),mob=document.querySelector('.about-m');mob.insertAdjacentHTML('beforeend',bioEl.innerHTML);
-document.querySelectorAll('body>nav a[href="#about"]').forEach(a=>a.addEventListener('click',e=>{if(matchMedia('(max-width:800px)').matches){e.preventDefault();mob.scrollIntoView({behavior:'smooth'})}}));
-</script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Amit Hasan | Full Stack Developer</title>
+    <link rel="preload" as="image" href="amit.webp" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: Manrope, sans-serif;
+        background: #fff;
+        color: #0d0d0d;
+        overflow-x: clip;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      nav {
+        position: fixed;
+        inset: 0 0 auto;
+        z-index: 20;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 5vw;
+        background: #fffffff0;
+      }
+      nav div {
+        display: flex;
+        gap: 28px;
+        align-items: center;
+      }
+      nav a.on {
+        border-bottom: 1px solid;
+      }
+      .btn {
+        display: inline-block;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 10px 20px;
+        font-weight: 600;
+        font-size: 14px;
+        background: #fff;
+      }
+      .dark {
+        background: #111;
+        color: #fff;
+        border-color: #111;
+      }
+      .hero {
+        position: relative;
+        height: 100svh;
+        min-height: 600px;
+        overflow: hidden;
+      }
+      .ghost,
+      h1 {
+        position: absolute;
+        width: 100%;
+        text-align: center;
+        font-family: Michroma, sans-serif;
+        font-weight: 400;
+        line-height: 1.1;
+        -webkit-text-stroke: 0.025em currentColor;
+      }
+      .ghost {
+        top: 12%;
+        font-size: 17vw;
+        color: #f5f5f5;
+        white-space: nowrap;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      h1 {
+        top: 30%;
+        font-size: 8vw;
+        z-index: 1;
+      }
+      .me {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        translate: -50%;
+        height: 68%;
+        max-width: none;
+        z-index: 3;
+        animation: up 0.9s ease both;
+      }
+      @keyframes up {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+      }
+      .who {
+        position: absolute;
+        left: 5vw;
+        top: 62%;
+        z-index: 4;
+      }
+      .who h2 {
+        font:
+          20px Michroma,
+          sans-serif;
+        margin-bottom: 16px;
+      }
+      .marq {
+        position: absolute;
+        bottom: 9%;
+        width: 100%;
+        z-index: 2;
+        overflow: hidden;
+      }
+      .row {
+        display: flex;
+        width: max-content;
+        animation: run 30s linear infinite;
+      }
+      .row + .row {
+        animation-direction: reverse;
+        margin-top: 10px;
+      }
+      .row span {
+        border: 1px solid #ddd;
+        border-radius: 30px;
+        padding: 7px 18px;
+        margin-right: 12px;
+        font-size: 14px;
+        background: #fff;
+      }
+      @keyframes run {
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      #about {
+        padding: 110px 5vw;
+        max-width: 900px;
+        font-size: clamp(20px, 2.4vw, 30px);
+        line-height: 1.6;
+      }
+      #projects {
+        padding: 100px 5vw;
+      }
+      #projects > h2,
+      #contact h2 {
+        font-size: clamp(34px, 5vw, 64px);
+        margin-bottom: 40px;
+      }
+      .card {
+        position: sticky;
+        max-width: 1000px;
+        margin: 0 auto 12vh;
+        min-height: 420px;
+        border-radius: 14px;
+        padding: 36px;
+        color: #fff;
+        box-shadow: 0 12px 40px #0005;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: space-between;
+      }
+      .card h3 {
+        font-size: clamp(28px, 4vw, 48px);
+      }
+      .card p {
+        max-width: 60ch;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      .card .btn {
+        color: #111;
+        margin-right: 8px;
+      }
+      #contact {
+        background: #0b0b0d;
+        color: #fff;
+        padding: 90px 5vw;
+      }
+      #contact .btn {
+        color: #111;
+        margin: 0 8px 8px 0;
+      }
+      @media (max-width: 800px) {
+        nav .acts {
+          display: none;
+        }
+        nav div {
+          gap: 18px;
+          font-size: 14px;
+        }
+        .ghost {
+          top: 16%;
+        }
+        h1 {
+          top: 18%;
+          font-size: 9.5vw;
+        }
+        .me {
+          height: 52%;
+        }
+        .who {
+          top: 31%;
+          width: 100%;
+          left: 0;
+          text-align: center;
+        }
+        .marq {
+          bottom: 3%;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+        }
+      }
+      nav .acts {
+        gap: 20px;
+        color: #666;
+      }
+      .acts .btn {
+        color: #111;
+      }
+      .acts .dark {
+        color: #fff;
+      }
+      .ic {
+        display: flex;
+        background: none;
+        border: 0;
+        color: inherit;
+        cursor: pointer;
+      }
+      @media (max-width: 1000px) {
+        nav {
+          flex-direction: column;
+          gap: 12px;
+          padding: 12px 4vw;
+        }
+        nav .acts {
+          display: flex;
+          gap: 14px;
+        }
+        .acts .btn {
+          padding: 7px 12px;
+        }
+      }
+      .row span {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+      }
+      .stage {
+        position: relative;
+        height: 220svh;
+      }
+      #about {
+        position: absolute;
+        top: 100svh;
+      }
+      .hero {
+        position: sticky;
+        top: 0;
+      }
+      .me {
+        bottom: 7%;
+        height: 64%;
+      }
+      .floor {
+        position: absolute;
+        z-index: 4;
+        bottom: 7%;
+        left: 27%;
+        width: 46%;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          #bbb 20%,
+          #999 50%,
+          #bbb 80%,
+          transparent
+        );
+        box-shadow: 0 6px 18px 2px #0000001f;
+      }
+      .marq {
+        bottom: 17%;
+      }
+      .bio {
+        position: absolute;
+        z-index: 6;
+        right: 3.5vw;
+        top: 20%;
+        width: min(370px, 90vw);
+        max-height: 68%;
+        overflow-y: auto;
+        padding: 32px;
+        border: 1px solid #e8e8e8;
+        border-radius: 20px;
+        background: #fff;
+        box-shadow: 0 20px 60px #0000001f;
+        line-height: 1.8;
+        translate: 0 100svh;
+        visibility: hidden;
+      }
+      .bio p + p {
+        margin-top: 16px;
+      }
+      @media (max-width: 800px) {
+        .me {
+          height: 50%;
+        }
+        .floor {
+          left: 5%;
+          width: 90%;
+        }
+        .marq {
+          bottom: 11%;
+        }
+        .bio {
+          right: 5vw;
+          top: auto;
+          bottom: 3%;
+          max-height: 48%;
+          padding: 22px;
+          font-size: 14px;
+        }
+      }
+      .story {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 60px;
+        align-items: center;
+        padding: 100px 7vw;
+        color: #0d0d0d;
+        background: #fff;
+      }
+      .story h2 {
+        font-size: clamp(36px, 4.5vw, 58px);
+        margin-bottom: 32px;
+      }
+      .story p {
+        color: #555;
+        line-height: 1.75;
+        margin-bottom: 20px;
+        max-width: 62ch;
+      }
+      .story ul {
+        list-style: none;
+        border-left: 1px solid #ddd;
+        margin-top: 36px;
+      }
+      .story li {
+        position: relative;
+        padding: 0 0 26px 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        color: #555;
+      }
+      .story li::before {
+        content: "";
+        position: absolute;
+        left: -5px;
+        top: 5px;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #111;
+      }
+      .story li b {
+        color: #111;
+        font-size: 18px;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .stats div {
+        border: 1px solid #e8e8e8;
+        border-radius: 18px;
+        background: #fff;
+        box-shadow: 0 12px 36px #0000000f;
+        padding: 26px;
+        min-height: 155px;
+        color: #555;
+        font-size: 14px;
+      }
+      .stats b {
+        display: block;
+        color: #111;
+        font-size: 42px;
+        margin-bottom: 6px;
+      }
+      @media (max-width: 800px) {
+        .story {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+      }
+      .card {
+        will-change: rotate, translate, scale;
+      }
+      .row {
+        will-change: transform;
+      }
+      .bio {
+        transition: translate 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      #projects .card {
+        max-width: 900px;
+        min-height: 0;
+        padding: 26px;
+        justify-content: flex-start;
+        gap: 20px;
+        border: 2px solid #ffffffcc;
+        box-shadow: 0 20px 60px #0007;
+      }
+      .card header {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+      .card header em {
+        font-style: normal;
+        font-weight: 800;
+        font-size: 48px;
+        line-height: 1;
+        opacity: 0.85;
+      }
+      .card header h3 {
+        font-size: 22px;
+      }
+      .card .body {
+        display: grid;
+        grid-template-columns: 1.15fr 1fr;
+        gap: 18px;
+        align-items: start;
+      }
+      .card .shot img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16/10;
+        object-fit: cover;
+        object-position: top;
+        border-radius: 12px;
+      }
+      .card .body p {
+        font-size: 15px;
+        line-height: 1.65;
+      }
+      .card ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        list-style: none;
+        margin: 16px 0 20px;
+      }
+      .card li {
+        font-size: 12px;
+        padding: 6px 12px;
+        border-radius: 20px;
+        background: #ffffff1c;
+      }
+      @media (max-width: 800px) {
+        #projects .card {
+          padding: 18px;
+        }
+        .card .body {
+          grid-template-columns: 1fr;
+        }
+        .card header em {
+          font-size: 34px;
+        }
+        .card .body p {
+          font-size: 14px;
+        }
+      }
+      .stage {
+        height: 300svh;
+      }
+      .hero {
+        z-index: 0;
+      }
+      .story {
+        position: relative;
+        z-index: 7;
+        margin-top: -100svh;
+        min-height: 100svh;
+        border-radius: 28px 28px 0 0;
+        box-shadow: 0 -20px 60px #00000024;
+      }
+      #projects {
+        position: relative;
+        isolation: isolate;
+        background:
+          radial-gradient(circle at 12% 18%, #b9d4ff80, transparent 32%),
+          radial-gradient(circle at 88% 45%, #e3c8ff73, transparent 30%),
+          radial-gradient(circle at 20% 80%, #bff0e473, transparent 32%), #fff;
+      }
+      #projects .card {
+        background: linear-gradient(
+          135deg,
+          #ffffffb8,
+          #ffffff70 45%,
+          #ffffff9e
+        ) !important;
+        color: #111;
+        -webkit-backdrop-filter: blur(30px) saturate(180%);
+        backdrop-filter: blur(30px) saturate(180%);
+        border: 1px solid #fff;
+        border-radius: 30px;
+        box-shadow:
+          0 24px 60px #1e2a5026,
+          inset 0 1px 1px #fff,
+          inset 0 -12px 30px #ffffff80,
+          0 0 0 1px #0000000d;
+        overflow: hidden;
+      }
+      #projects .card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(
+            115deg,
+            transparent 35%,
+            #ffffffb3 48%,
+            transparent 60%
+          )
+          120% 0/250% 100%;
+        transition: background-position 0.9s ease;
+      }
+      #projects .card:hover::before {
+        background-position: -20% 0;
+      }
+      .card li {
+        background: #ffffffa6;
+        border: 1px solid #0000000f;
+      }
+      .card .shot img {
+        border: 1px solid #fff;
+        box-shadow: 0 10px 30px #00000024;
+        border-radius: 18px;
+      }
+      #projects .card .btn {
+        background: #111;
+        color: #fff;
+        border-color: #111;
+        border-radius: 30px;
+      }
+      @supports not (
+        (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))
+      ) {
+        #projects .card {
+          background: #f6f7fb !important;
+        }
+      }
+      #projects {
+        background: #fff;
+      }
+      #projects .card {
+        background: #fff !important;
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+        border: 1px solid #e6e6e6;
+        box-shadow: 0 18px 50px #0000001a;
+      }
+      #projects .card::before {
+        display: none;
+      }
+      .card li {
+        background: #f4f4f4;
+      }
+      .cwrap {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 56px;
+        flex-wrap: wrap;
+        max-width: 1300px;
+        margin: 0 auto;
+      }
+      .cleft {
+        max-width: 460px;
+      }
+      .cnav {
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        gap: 28px 56px;
+      }
+      .cnav h4 {
+        font:
+          500 11px/1 ui-monospace,
+          Menlo,
+          monospace;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #ffffff73;
+        margin-bottom: 22px;
+      }
+      .cnav a {
+        display: block;
+        color: #fff;
+        margin-bottom: 14px;
+        font-size: 15px;
+        opacity: 0.92;
+      }
+      .cnav a:hover {
+        opacity: 1;
+        text-decoration: underline;
+      }
+      .copy {
+        max-width: 1300px;
+        margin: 56px auto 0;
+        padding-top: 24px;
+        border-top: 1px solid #ffffff1f;
+        color: #ffffff73;
+        font-size: 13px;
+      }
+      @media (max-width: 800px) {
+        .cwrap {
+          gap: 36px;
+        }
+        .cnav {
+          grid-template-columns: 1fr 1fr;
+          gap: 32px;
+        }
+      }
+      .about-m {
+        display: none;
+      }
+      @media (max-width: 800px) {
+        .stage {
+          height: auto;
+        }
+        .stage #about {
+          display: none;
+        }
+        .hero {
+          position: relative;
+          height: 100svh;
+        }
+        .bio {
+          display: none;
+        }
+        .about-m {
+          display: block;
+          padding: 80px 6vw 60px;
+          background: #fff;
+        }
+        .about-m h2 {
+          font-size: clamp(32px, 9vw, 44px);
+          margin-bottom: 24px;
+        }
+        .about-m p {
+          font-size: 16px;
+          line-height: 1.8;
+          color: #333;
+        }
+        .about-m p + p {
+          margin-top: 16px;
+        }
+        .story {
+          margin-top: 0;
+          border-radius: 0;
+          box-shadow: none;
+          min-height: 0;
+        }
+      }
+      .me {
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        translate: none;
+        width: auto;
+        aspect-ratio: 1054/1104;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div>
+        <a href="#home">Home</a><a href="#about">About</a
+        ><a href="#projects">Projects</a>
+      </div>
+      <div class="acts">
+        <a
+          class="ic"
+          href="https://github.com/Amit-hasan7"
+          target="_blank"
+          rel="noopener"
+          aria-label="GitHub"
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5a4.6 4.6 0 0 0-1-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.8 0C6.2 2.3 5.1 2.6 5.1 2.6A4.2 4.2 0 0 0 5 5.8 4.6 4.6 0 0 0 4 9c0 3.5 3 5.5 6 5.5a4.8 4.8 0 0 0-1 3.5v4"
+            />
+            <path d="M9 18c-4.5 2-5-2-7-2" /></svg></a
+        ><a
+          class="ic"
+          href="https://www.linkedin.com/in/amit-hassan-93893a217/"
+          target="_blank"
+          rel="noopener"
+          aria-label="LinkedIn"
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"
+            />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" /></svg></a
+        ><a
+          class="ic"
+          href="mailto:amithassan58296v@gmail.com"
+          aria-label="Email"
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-10 6L2 7" /></svg></a
+        ><button class="ic" id="share" aria-label="Share">
+          <svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4" />
+          </svg></button
+        ><a
+          class="btn"
+          href="https://wa.me/8801873395984"
+          target="_blank"
+          rel="noopener"
+          >Connect</a
+        ><a class="btn dark" href="resume.pdf" download>Get Resume</a>
+      </div>
+    </nav>
+    <div class="stage" id="home">
+      <i id="about"></i>
+      <header class="hero">
+        <div class="ghost" aria-hidden="true">
+          <span>FULL</span><span>STACK DEV</span>
+        </div>
+        <h1>FULL STACK<br />DEVELOPER</h1>
+        <div class="who">
+          <h2>AMIT HASAN</h2>
+          <a class="btn dark" href="#projects">View projects</a>
+          <a class="btn" href="#contact">Connect</a>
+        </div>
+        <div class="marq">
+          <div class="row"></div>
+          <div class="row"></div>
+        </div>
+        <div class="floor"></div>
+        <img
+          class="me"
+          src="amit.webp"
+          alt="Amit Hasan"
+          width="1054"
+          height="1104"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <aside class="bio" tabindex="0" aria-label="About Amit">
+          <p>
+            I’m Amit Hasan, a full stack developer. I build web apps with
+            React.js, Next.js, Node.js, REST APIs and Supabase, from the
+            interface to the data behind it.
+          </p>
+          <p>
+            My projects include a rider gallery with user login, a private photo
+            gallery, a bilingual website for the youth platform Tarunnya 360,
+            and a shoppable runway demo.
+          </p>
+          <p>
+            I care about clear layouts, pages that work well on phones and
+            desktops, and features people can use without instructions.
+          </p>
+          <p>
+            Have a project or an idea? Press Connect to message me on WhatsApp.
+          </p>
+        </aside>
+      </header>
+    </div>
+    <!-- Verify every number, job and date below before publishing -->
+    <section class="about-m" id="about-m"><h2>About</h2></section>
+    <section class="story">
+      <div>
+        <h2>Less, but better.</h2>
+        <p>
+          I’ve spent the last two years designing and building digital products,
+          from early-stage prototypes to interfaces used by hundreds of
+          thousands of people. My work sits at the intersection of design
+          restraint and engineering discipline.
+        </p>
+        <p>
+          I care about type that sets correctly, motion that explains rather
+          than decorates, and code that the next person can actually read. If
+          something can be removed without losing meaning, it gets removed.
+        </p>
+        <ul>
+          <li>
+            <small>2024 – Now</small><b>Senior Front-end Engineer</b
+            ><span>Freelance, Remote</span>
+          </li>
+          <li>
+            <small>2023 – 2024</small><b>Product Designer &amp; Developer</b
+            ><span>Northwind Studio, Dhaka</span>
+          </li>
+        </ul>
+      </div>
+      <div class="stats">
+        <div><b>3+</b>Years designing &amp; shipping</div>
+        <div><b>40+</b>Products launched</div>
+        <div><b>98</b>Average Lighthouse score</div>
+        <div><b>12</b>Countries worked with</div>
+      </div>
+    </section>
+    <section id="projects"><h2>Projects</h2></section>
+    <footer id="contact">
+      <div class="cwrap">
+        <div class="cleft">
+          <h2>Let’s work together</h2>
+          <a class="btn" href="mailto:amithassan58296v@gmail.com">Email me</a
+          ><a
+            class="btn"
+            href="https://wa.me/8801873395984"
+            target="_blank"
+            rel="noopener"
+            >WhatsApp</a
+          ><a
+            class="btn"
+            href="https://www.linkedin.com/in/amit-hassan-93893a217/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          ><a
+            class="btn"
+            href="https://github.com/Amit-hasan7"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </div>
+        <div class="cnav" role="navigation" aria-label="Footer">
+          <div>
+            <h4>Work</h4>
+            <a href="#projects">Projects</a>
+          </div>
+          <div>
+            <h4>Elsewhere</h4>
+            <a
+              href="https://github.com/Amit-hasan7"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            ><a
+              href="https://www.linkedin.com/in/amit-hassan-93893a217/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <a href="mailto:amithassan58296v@gmail.com">Email</a
+            ><a
+              href="https://wa.me/8801873395984"
+              target="_blank"
+              rel="noopener"
+              >WhatsApp</a
+            >
+          </div>
+          <div>
+            <h4>Details</h4>
+            <a href="#about">About</a><a href="#home">Back to top</a>
+          </div>
+        </div>
+      </div>
+      <p class="copy">© 2026 Amit Hasan. All rights reserved.</p>
+    </footer>
+    <script>
+      // [name, description, tech, live link, color]
+      const projects = [
+        [
+          "Jersey Shop",
+          "An online jersey store for club and country kits, with delivery across Bangladesh, bKash payments or cash on delivery, customer accounts and an admin dashboard.",
+          "React.js, Supabase, bKash, Vercel",
+          "https://jersey-shop-nine-lovat.vercel.app",
+          "#0b3d2c",
+        ],
+        [
+          "Try the Look",
+          "A shoppable runway demo: browse styled looks, tap a pin to see each piece and build a shortlist.",
+          "E-commerce front end",
+          "https://e-commerce22353.netlify.app",
+          "#7a1f2b",
+        ],
+        [
+          "TakeOff",
+          "A rider gallery where people log in, add their bike and share its story.",
+          "HTML, CSS, JavaScript, Supabase",
+          "https://bro-z-psi.vercel.app",
+          "#17171a",
+        ],
+        [
+          "Tarunnya 360",
+          "Bilingual website for a youth empowerment platform in Bangladesh, with events, programs, partners and a join form.",
+          "Responsive web, English and Bangla",
+          "https://tarunnya360.vercel.app",
+          "#0f3d66",
+        ],
+        [
+          "My Gallery",
+          "A private photo gallery with drag-and-drop upload. Each user sees only their own photos.",
+          "Web app, image upload",
+          "https://my-gallery-coral.vercel.app",
+          "#4b2a73",
+        ],
+      ];
+      const $ = (s) => document.querySelector(s);
+      const icons = {
+        "React.js":
+          "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZyBmaWxsPSIjNjFEQUZCIj48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSIxMS40Ii8+PHBhdGggZD0iTTEwNy4zIDQ1LjJjLTIuMi0uOC00LjUtMS42LTYuOS0yLjMuNi0yLjQgMS4xLTQuOCAxLjUtNy4xIDIuMS0xMy4yLS4yLTIyLjUtNi42LTI2LjEtMS45LTEuMS00LTEuNi02LjQtMS42LTcgMC0xNS45IDUuMi0yNC45IDEzLjktOS04LjctMTcuOS0xMy45LTI0LjktMTMuOS0yLjQgMC00LjUuNS02LjQgMS42LTYuNCAzLjctOC43IDEzLTYuNiAyNi4xLjQgMi4zLjkgNC43IDEuNSA3LjEtMi40LjctNC43IDEuNC02LjkgMi4zQzguMiA1MCAxLjQgNTYuNiAxLjQgNjRzNi45IDE0IDE5LjMgMTguOGMyLjIuOCA0LjUgMS42IDYuOSAyLjMtLjYgMi40LTEuMSA0LjgtMS41IDcuMS0yLjEgMTMuMi4yIDIyLjUgNi42IDI2LjEgMS45IDEuMSA0IDEuNiA2LjQgMS42IDcuMSAwIDE2LTUuMiAyNC45LTEzLjkgOSA4LjcgMTcuOSAxMy45IDI0LjkgMTMuOSAyLjQgMCA0LjUtLjUgNi40LTEuNiA2LjQtMy43IDguNy0xMyA2LjYtMjYuMS0uNC0yLjMtLjktNC43LTEuNS03LjEgMi40LS43IDQuNy0xLjQgNi45LTIuMyAxMi41LTQuOCAxOS4zLTExLjQgMTkuMy0xOC44cy02LjgtMTQtMTkuMy0xOC44ek05Mi41IDE0LjdjNC4xIDIuNCA1LjUgOS44IDMuOCAyMC4zLS4zIDIuMS0uOCA0LjMtMS40IDYuNi01LjItMS4yLTEwLjctMi0xNi41LTIuNS0zLjQtNC44LTYuOS05LjEtMTAuNC0xMyA3LjQtNy4zIDE0LjktMTIuMyAyMS0xMi4zIDEuMyAwIDIuNS4zIDMuNS45ek04MS4zIDc0Yy0xLjggMy4yLTMuOSA2LjQtNi4xIDkuNi0zLjcuMy03LjQuNC0xMS4yLjQtMy45IDAtNy42LS4xLTExLjItLjQtMi4yLTMuMi00LjItNi40LTYtOS42LTEuOS0zLjMtMy43LTYuNy01LjMtMTAgMS42LTMuMyAzLjQtNi43IDUuMy0xMCAxLjgtMy4yIDMuOS02LjQgNi4xLTkuNiAzLjctLjMgNy40LS40IDExLjItLjQgMy45IDAgNy42LjEgMTEuMi40IDIuMiAzLjIgNC4yIDYuNCA2IDkuNiAxLjkgMy4zIDMuNyA2LjcgNS4zIDEwLTEuNyAzLjMtMy40IDYuNi01LjMgMTB6bTguMy0zLjNjMS41IDMuNSAyLjcgNi45IDMuOCAxMC4zLTMuNC44LTcgMS40LTEwLjggMS45IDEuMi0xLjkgMi41LTMuOSAzLjYtNiAxLjItMi4xIDIuMy00LjIgMy40LTYuMnpNNjQgOTcuOGMtMi40LTIuNi00LjctNS40LTYuOS04LjMgMi4zLjEgNC42LjIgNi45LjIgMi4zIDAgNC42LS4xIDYuOS0uMi0yLjIgMi45LTQuNSA1LjctNi45IDguM3ptLTE4LjYtMTVjLTMuOC0uNS03LjQtMS4xLTEwLjgtMS45IDEuMS0zLjMgMi4zLTYuOCAzLjgtMTAuMyAxLjEgMiAyLjIgNC4xIDMuNCA2LjEgMS4yIDIuMiAyLjQgNC4xIDMuNiA2LjF6bS03LTI1LjVjLTEuNS0zLjUtMi43LTYuOS0zLjgtMTAuMyAzLjQtLjggNy0xLjQgMTAuOC0xLjktMS4yIDEuOS0yLjUgMy45LTMuNiA2LTEuMiAyLjEtMi4zIDQuMi0zLjQgNi4yek02NCAzMC4yYzIuNCAyLjYgNC43IDUuNCA2LjkgOC4zLTIuMy0uMS00LjYtLjItNi45LS4yLTIuMyAwLTQuNi4xLTYuOS4yIDIuMi0yLjkgNC41LTUuNyA2LjktOC4zem0yMi4yIDIxbC0zLjYtNmMzLjguNSA3LjQgMS4xIDEwLjggMS45LTEuMSAzLjMtMi4zIDYuOC0zLjggMTAuMy0xLjEtMi4xLTIuMi00LjItMy40LTYuMnpNMzEuNyAzNWMtMS43LTEwLjUtLjMtMTcuOSAzLjgtMjAuMyAxLS42IDIuMi0uOSAzLjUtLjkgNiAwIDEzLjUgNC45IDIxIDEyLjMtMy41IDMuOC03IDguMi0xMC40IDEzLTUuOC41LTExLjMgMS40LTE2LjUgMi41LS42LTIuMy0xLTQuNS0xLjQtNi42ek03IDY0YzAtNC43IDUuNy05LjcgMTUuNy0xMy40IDItLjggNC4yLTEuNSA2LjQtMi4xIDEuNiA1IDMuNiAxMC4zIDYgMTUuNi0yLjQgNS4zLTQuNSAxMC41LTYgMTUuNUMxNS4zIDc1LjYgNyA2OS42IDcgNjR6bTI4LjUgNDkuM2MtNC4xLTIuNC01LjUtOS44LTMuOC0yMC4zLjMtMi4xLjgtNC4zIDEuNC02LjYgNS4yIDEuMiAxMC43IDIgMTYuNSAyLjUgMy40IDQuOCA2LjkgOS4xIDEwLjQgMTMtNy40IDcuMy0xNC45IDEyLjMtMjEgMTIuMy0xLjMgMC0yLjUtLjMtMy41LS45ek05Ni4zIDkzYzEuNyAxMC41LjMgMTcuOS0zLjggMjAuMy0xIC42LTIuMi45LTMuNS45LTYgMC0xMy41LTQuOS0yMS0xMi4zIDMuNS0zLjggNy04LjIgMTAuNC0xMyA1LjgtLjUgMTEuMy0xLjQgMTYuNS0yLjUuNiAyLjMgMSA0LjUgMS40IDYuNnptOS0xNS42Yy0yIC44LTQuMiAxLjUtNi40IDIuMS0xLjYtNS0zLjYtMTAuMy02LTE1LjYgMi40LTUuMyA0LjUtMTAuNSA2LTE1LjUgMTMuOCA0IDIyLjEgMTAgMjIuMSAxNS42IDAgNC43LTUuOCA5LjctMTUuNyAxMy40eiIvPjwvZz48L3N2Zz4=",
+        "Next.js":
+          "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2NCIvPjxwYXRoIGZpbGw9InVybCgjYSkiIGQ9Ik0xMDYuMzE3IDExMi4wMTQgNDkuMTY3IDM4LjRIMzguNHY1MS4xNzloOC42MTR2LTQwLjI0bDUyLjU0IDY3Ljg4NGE2NC4yMTYgNjQuMjE2IDAgMCAwIDYuNzYzLTUuMjA5eiIvPjxwYXRoIGZpbGw9InVybCgjYikiIGQ9Ik04MS43NzggMzguNGg4LjUzM3Y1MS4yaC04LjUzM3oiLz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIxMDkiIHgyPSIxNDQuNSIgeTE9IjExNi41IiB5Mj0iMTYwLjUiIGdyYWRpZW50VHJhbnNmb3JtPSJzY2FsZSguNzExMTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgxPSIxMjEiIHgyPSIxMjAuNzk5IiB5MT0iNTQiIHkyPSIxMDYuODc1IiBncmFkaWVudFRyYW5zZm9ybT0ic2NhbGUoLjcxMTExKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPgo=",
+        "Node.js":
+          "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSJ1cmwoI2EpIiBkPSJNNjYuOTU4LjgyNWE2LjA3IDYuMDcgMCAwIDAtNi4wMzUgMEwxMS4xMDMgMjkuNzZjLTEuODk1IDEuMDcyLTIuOTYgMy4wOTUtMi45NiA1LjI0djU3Ljk4OGMwIDIuMTQzIDEuMTgzIDQuMTY3IDIuOTU4IDUuMjRsNDkuODIgMjguOTM0YTYuMDcgNi4wNyAwIDAgMCA2LjAzNiAwbDQ5LjgyLTI4LjkzNWMxLjg5NC0xLjA3MiAyLjk1OC0zLjA5NiAyLjk1OC01LjI0VjM1YzAtMi4xNDQtMS4xODMtNC4xNjctMi45NTgtNS4yNHoiLz48cGF0aCBmaWxsPSJ1cmwoI2IpIiBkPSJNMTE2Ljg5NyAyOS43NiA2Ni44NDEuODI1QTguMTYxIDguMTYxIDAgMCAwIDY1LjMwMi4yM0w5LjIxIDk2Ljc5OGE2LjI1MSA2LjI1MSAwIDAgMCAxLjY1NyAxLjQzbDUwLjA1NyAyOC45MzRjMS40Mi44MzMgMy4wNzYgMS4wNzIgNC42MTUuNTk1bDUyLjY2LTk2LjkyNWEzLjcwMiAzLjcwMiAwIDAgMC0xLjMwMi0xLjA3MnoiLz48cGF0aCBmaWxsPSJ1cmwoI2MpIiBkPSJNMTE2Ljg5OCA5OC4yMjVjMS40Mi0uODMzIDIuNDg1LTIuMjYyIDIuOTU4LTMuODFMNjUuMDY2LjEwOGMtMS40Mi0uMjM4LTIuOTU5LS4xMTktNC4yNi43MTVMMTEuMTA0IDI5LjYzOWw1My42MDYgOTguMzU1Yy43MS0uMTIgMS41NC0uMzU4IDIuMjUtLjcxNXoiLz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIzNC41MTMiIHgyPSIyNy4xNTciIHkxPSIxNS41MzUiIHkyPSIzMC40NDgiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyOS4yNDIgLTczLjcxNSkgc2NhbGUoNi4xODUyMykiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjM0Y4NzNGIi8+PHN0b3Agb2Zmc2V0PSIuMzMiIHN0b3AtY29sb3I9IiMzRjhCM0QiLz48c3RvcCBvZmZzZXQ9Ii42MzciIHN0b3AtY29sb3I9IiMzRTk2MzgiLz48c3RvcCBvZmZzZXQ9Ii45MzQiIHN0b3AtY29sb3I9IiMzREE5MkUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzREFFMkIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDE9IjMwLjAwOSIgeDI9IjUwLjUzMyIgeTE9IjIzLjM1OSIgeTI9IjguMjg4IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKC0xMjkuMjQyIC03My43MTUpIHNjYWxlKDYuMTg1MjMpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMTM4IiBzdG9wLWNvbG9yPSIjM0Y4NzNGIi8+PHN0b3Agb2Zmc2V0PSIuNDAyIiBzdG9wLWNvbG9yPSIjNTJBMDQ0Ii8+PHN0b3Agb2Zmc2V0PSIuNzEzIiBzdG9wLWNvbG9yPSIjNjRCNzQ5Ii8+PHN0b3Agb2Zmc2V0PSIuOTA4IiBzdG9wLWNvbG9yPSIjNkFCRjRCIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImMiIHgxPSIyMS45MTciIHgyPSI0MC41NTUiIHkxPSIyMi4yNjEiIHkyPSIyMi4yNjEiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyOS4yNDIgLTczLjcxNSkgc2NhbGUoNi4xODUyMykiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4wOTIiIHN0b3AtY29sb3I9IiM2QUJGNEIiLz48c3RvcCBvZmZzZXQ9Ii4yODciIHN0b3AtY29sb3I9IiM2NEI3NDkiLz48c3RvcCBvZmZzZXQ9Ii41OTgiIHN0b3AtY29sb3I9IiM1MkEwNDQiLz48c3RvcCBvZmZzZXQ9Ii44NjIiIHN0b3AtY29sb3I9IiMzRjg3M0YiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4K",
+        Supabase:
+          "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSI1My45NzQiIHgyPSI5NC4xNjMiIHkxPSI1NC45NzQiIHkyPSI3MS44MjkiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjkuMzg3IDYwLjA5Nikgc2NhbGUoMS4xNDM2KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzI0OTM2MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzNlY2Y4ZSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJiIiB4MT0iMzYuMTU2IiB4Mj0iNTQuNDg0IiB5MT0iMzAuNTc4IiB5Mj0iNjUuMDgxIiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDI5LjM4NyA2MC4wOTYpIHNjYWxlKDEuMTQzNikiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGZpbGw9InVybCgjYSkiIGQ9Ik0xMDIuMjQgMTg2LjIxYy0zLjI2NyA0LjExNy05LjkwNCAxLjg2Mi05Ljk3Ny0zLjM5N2wtMS4xNTYtNzYuOTA2aDUxLjcxNWM5LjM2NSAwIDE0LjU4NyAxMC44MTcgOC43NjMgMTguMTQ5eiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI3LjcyMiAtNjAuMzM4KSIvPjxwYXRoIGZpbGw9InVybCgjYikiIGZpbGwtb3BhY2l0eT0iLjIiIGQ9Ik0xMDIuMjQgMTg2LjIxYy0zLjI2NyA0LjExNy05LjkwNCAxLjg2Mi05Ljk3Ny0zLjM5N2wtMS4xNTYtNzYuOTA2aDUxLjcxNWM5LjM2NSAwIDE0LjU4NyAxMC44MTcgOC43NjMgMTguMTQ5eiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI3LjcyMiAtNjAuMzM4KSIvPjxwYXRoIGZpbGw9IiMzZWNmOGUiIGQ9Ik01My40ODQgMi4xMjhjMy4yNjctNC4xMTcgOS45MDUtMS44NjIgOS45NzcgMy4zOTZsLjUwOCA3Ni45MDdIMTIuOTAyYy05LjM2NSAwLTE0LjU4Ny0xMC44MTctOC43NjQtMTguMTQ5eiIvPjwvc3ZnPgo=",
+        HTML: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjRTQ0RDI2IiBkPSJNMTkuMDM3IDExMy44NzZMOS4wMzIgMS42NjFoMTA5LjkzNmwtMTAuMDE2IDExMi4xOTgtNDUuMDE5IDEyLjQ4eiIvPjxwYXRoIGZpbGw9IiNGMTY1MjkiIGQ9Ik02NCAxMTYuOGwzNi4zNzgtMTAuMDg2IDguNTU5LTk1Ljg3OEg2NHoiLz48cGF0aCBmaWxsPSIjRUJFQkVCIiBkPSJNNjQgNTIuNDU1SDQ1Ljc4OEw0NC41MyAzOC4zNjFINjRWMjQuNTk5SDI5LjQ4OWwuMzMgMy42OTIgMy4zODIgMzcuOTI3SDY0em0wIDM1Ljc0M2wtLjA2MS4wMTctMTUuMzI3LTQuMTQtLjk3OS0xMC45NzVIMzMuODE2bDEuOTI4IDIxLjYwOSAyOC4xOTMgNy44MjYuMDYzLS4wMTd6Ii8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTYzLjk1MiA1Mi40NTV2MTMuNzYzaDE2Ljk0N2wtMS41OTcgMTcuODQ5LTE1LjM1IDQuMTQzdjE0LjMxOWwyOC4yMTUtNy44Mi4yMDctMi4zMjUgMy4yMzQtMzYuMjMzLjMzNS0zLjY5NmgtMy43MDh6bTAtMjcuODU2djEzLjc2MmgzMy4yNDRsLjI3Ni0zLjA5Mi42MjgtNi45NzguMzI5LTMuNjkyeiIvPjwvc3ZnPg==",
+        CSS: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMTU3MkI2IiBkPSJNMTguODE0IDExNC4xMjNMOC43NiAxLjM1MmgxMTAuNDhsLTEwLjA2NCAxMTIuNzU0LTQ1LjI0MyAxMi41NDMtNDUuMTE5LTEyLjUyNnoiLz48cGF0aCBmaWxsPSIjMzNBOURDIiBkPSJNNjQuMDAxIDExNy4wNjJsMzYuNTU5LTEwLjEzNiA4LjYwMS05Ni4zNTRoLTQ1LjE2djEwNi40OXoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNjQuMDAxIDUxLjQyOWgxOC4zMDJsMS4yNjQtMTQuMTYzSDY0LjAwMVYyMy40MzVoMzQuNjgybC0uMzMyIDMuNzExLTMuNCAzOC4xMTRoLTMwLjk1VjUxLjQyOXoiLz48cGF0aCBmaWxsPSIjRUJFQkVCIiBkPSJNNjQuMDgzIDg3LjM0OWwtLjA2MS4wMTgtMTUuNDAzLTQuMTU5LS45ODUtMTEuMDMxSDMzLjc1MmwxLjkzNyAyMS43MTcgMjguMzMxIDcuODYzLjA2My0uMDE4di0xNC4zOXoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNODEuMTI3IDY0LjY3NWwtMS42NjYgMTguNTIyLTE1LjQyNiA0LjE2NHYxNC4zOWwyOC4zNTQtNy44NTguMjA4LTIuMzM3IDIuNDA2LTI2Ljg4MUg4MS4xMjd6Ii8+PHBhdGggZmlsbD0iI0VCRUJFQiIgZD0iTTY0LjA0OCAyMy40MzV2MTMuODMxSDMwLjY0bC0uMjc3LTMuMTA4LS42My03LjAxMi0uMzMxLTMuNzExaDM0LjY0NnptLS4wNDcgMjcuOTk2djEzLjgzMUg0OC43OTJsLS4yNzctMy4xMDgtLjYzMS03LjAxMi0uMzMtMy43MTFoMTYuNDQ3eiIvPjwvc3ZnPg==",
+        JavaScript:
+          "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjRjBEQjRGIiBkPSJNMS40MDggMS40MDhoMTI1LjE4NHYxMjUuMTg1SDEuNDA4eiIvPjxwYXRoIGZpbGw9IiMzMjMzMzAiIGQ9Ik0xMTYuMzQ3IDk2LjczNmMtLjkxNy01LjcxMS00LjY0MS0xMC41MDgtMTUuNjcyLTE0Ljk4MS0zLjgzMi0xLjc2MS04LjEwNC0zLjAyMi05LjM3Ny01LjkyNi0uNDUyLTEuNjktLjUxMi0yLjY0Mi0uMjI2LTMuNjY1LjgyMS0zLjMyIDQuNzg0LTQuMzU1IDcuOTI1LTMuNDAzIDIuMDIzLjY3OCAzLjkzOCAyLjIzNyA1LjA5MyA0LjcyNCA1LjQwMi0zLjQ5OCA1LjM5MS0zLjQ3NSA5LjE2My01Ljg3OS0xLjM4MS0yLjE0MS0yLjExOC0zLjEyOS0zLjAyMi00LjA0NS0zLjI0OS0zLjYyOS03LjY3Ni01LjQ5OC0xNC43NTYtNS4zNTVsLTMuNjg4LjQ3N2MtMy41MzQuODkzLTYuOTAyIDIuNzQ4LTguODc3IDUuMjM1LTUuOTI2IDYuNzI0LTQuMjM2IDE4LjQ5MiAyLjk3NSAyMy4zMzUgNy4xMDQgNS4zMzIgMTcuNTQgNi41NDUgMTguODczIDExLjUzMSAxLjI5NyA2LjEwNC00LjQ4NiA4LjA4LTEwLjIzNCA3LjM3OC00LjIzNi0uODgxLTYuNTkyLTMuMDM0LTkuMTM5LTYuOTQ5LTQuNjg4IDIuNzEzLTQuNjg4IDIuNzEzLTkuNTA4IDUuNDg1IDEuMTQzIDIuNDk5IDIuMzQ0IDMuNjMgNC4yNiA1Ljc5NSA5LjA2OCA5LjE5OCAzMS43NiA4Ljc0NiAzNS44My01LjE3Ni4xNjUtLjQ3OCAxLjI2MS0zLjY2Ni4zOC04LjU4MXpNNjkuNDYyIDU4Ljk0M0g1Ny43NTNsLS4wNDggMzAuMjcyYzAgNi40MzguMzMzIDEyLjM0LS43MTQgMTQuMTQ5LTEuNzEzIDMuNTU4LTYuMTUyIDMuMTE3LTguMTc1IDIuNDI3LTIuMDU5LTEuMDEyLTMuMTA2LTIuNDUxLTQuMzE5LTQuNDg1LS4zMzMtLjU4NC0uNTgzLTEuMDM2LS42NjctMS4wNzFsLTkuNTIgNS44M2MxLjU4MyAzLjI0OSAzLjkxNSA2LjA2OSA2LjkwMiA3LjkwMSA0LjQ2MiAyLjY3OCAxMC40NTkgMy40OTkgMTYuNzMxIDIuMDU5IDQuMDgyLTEuMTg5IDcuNjA0LTMuNjUyIDkuNDQ4LTcuNDAxIDIuNjY2LTQuOTE1IDIuMDk0LTEwLjg2NCAyLjA3LTE3LjQ0NC4wNi0xMC43MzUuMDAxLTIxLjQ2OC4wMDEtMzIuMjM3eiIvPjwvc3ZnPg==",
+        GitHub:
+          "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZyBmaWxsPSIjMTgxNjE2Ij48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTY0IDUuMTAzYy0zMy4zNDcgMC02MC4zODggMjcuMDM1LTYwLjM4OCA2MC4zODggMCAyNi42ODIgMTcuMzAzIDQ5LjMxNyA0MS4yOTcgNTcuMzAzIDMuMDE3LjU2IDQuMTI1LTEuMzEgNC4xMjUtMi45MDUgMC0xLjQ0LS4wNTYtNi4xOTctLjA4Mi0xMS4yNDMtMTYuOCAzLjY1My0yMC4zNDUtNy4xMjUtMjAuMzQ1LTcuMTI1LTIuNzQ3LTYuOTgtNi43MDUtOC44MzYtNi43MDUtOC44MzYtNS40OC0zLjc0OC40MTMtMy42Ny40MTMtMy42NyA2LjA2My40MjUgOS4yNTcgNi4yMjMgOS4yNTcgNi4yMjMgNS4zODYgOS4yMyAxNC4xMjcgNi41NjIgMTcuNTczIDUuMDIuNTQyLTMuOTAzIDIuMTA3LTYuNTY4IDMuODM0LTguMDc2LTEzLjQxMy0xLjUyNS0yNy41MTQtNi43MDQtMjcuNTE0LTI5Ljg0MyAwLTYuNTkzIDIuMzYtMTEuOTggNi4yMjMtMTYuMjEtLjYyOC0xLjUyLTIuNjk1LTcuNjYyLjU4NC0xNS45OCAwIDAgNS4wNy0xLjYyMyAxNi42MSA2LjE5QzUzLjcgMzUgNTguODY3IDM0LjMyNyA2NCAzNC4zMDRjNS4xMy4wMjMgMTAuMy42OTQgMTUuMTI3IDIuMDMzIDExLjUyNi03LjgxMyAxNi41OS02LjE5IDE2LjU5LTYuMTkgMy4yODcgOC4zMTcgMS4yMiAxNC40Ni41OTMgMTUuOTggMy44NzIgNC4yMyA2LjIxNSA5LjYxNyA2LjIxNSAxNi4yMSAwIDIzLjE5NC0xNC4xMjcgMjguMy0yNy41NzQgMjkuNzk2IDIuMTY3IDEuODc0IDQuMDk3IDUuNTUgNC4wOTcgMTEuMTgzIDAgOC4wOC0uMDcgMTQuNTgzLS4wNyAxNi41NzIgMCAxLjYwNyAxLjA4OCAzLjQ5IDQuMTQ4IDIuODk3IDIzLjk4LTcuOTk0IDQxLjI2My0zMC42MjIgNDEuMjYzLTU3LjI5NEMxMjQuMzg4IDMyLjE0IDk3LjM1IDUuMTA0IDY0IDUuMTA0eiIvPjxwYXRoIGQ9Ik0yNi40ODQgOTEuODA2Yy0uMTMzLjMtLjYwNS4zOS0xLjAzNS4xODUtLjQ0LS4xOTYtLjY4NS0uNjA1LS41NDMtLjkwNi4xMy0uMzEuNjAzLS4zOTUgMS4wNC0uMTg4LjQ0LjE5Ny42OS42MS41MzcuOTF6bTIuNDQ2IDIuNzI5Yy0uMjg3LjI2Ny0uODUuMTQzLTEuMjMyLS4yOC0uMzk2LS40Mi0uNDctLjk4My0uMTc3LTEuMjU0LjI5OC0uMjY2Ljg0NC0uMTQgMS4yNC4yOC4zOTQuNDI2LjQ3Mi45ODQuMTcgMS4yNTV6TTMxLjMxMiA5OC4wMTJjLS4zNy4yNTgtLjk3Ni4wMTctMS4zNS0uNTItLjM3LS41MzgtLjM3LTEuMTgzLjAxLTEuNDQuMzczLS4yNTguOTctLjAyNSAxLjM1LjUwNy4zNjguNTQ1LjM2OCAxLjE5LS4wMSAxLjQ1MnptMy4yNjEgMy4zNjFjLS4zMy4zNjUtMS4wMzYuMjY3LTEuNTUyLS4yMy0uNTI3LS40ODctLjY3NC0xLjE4LS4zNDMtMS41NDQuMzM2LS4zNjYgMS4wNDUtLjI2NCAxLjU2NC4yMy41MjcuNDg2LjY4NiAxLjE4LjMzMyAxLjU0M3ptNC41IDEuOTUxYy0uMTQ3LjQ3My0uODI1LjY4OC0xLjUxLjQ4Ni0uNjgzLS4yMDctMS4xMy0uNzYtLjk5LTEuMjM4LjE0LS40NzcuODIzLS43IDEuNTEyLS40ODUuNjgzLjIwNiAxLjEzLjc1Ni45ODggMS4yMzd6bTQuOTQzLjM2MWMuMDE3LjQ5OC0uNTYzLjkxLTEuMjguOTItLjcyMy4wMTctMS4zMDgtLjM4Ny0xLjMxNS0uODc3IDAtLjUwMy41NjgtLjkxIDEuMjktLjkyNC43MTctLjAxMyAxLjMwNi4zODcgMS4zMDYuODh6bTQuNTk4LS43ODJjLjA4Ni40ODUtLjQxMy45ODQtMS4xMjYgMS4xMTctLjcuMTMtMS4zNS0uMTcyLTEuNDQtLjY1My0uMDg2LS40OTguNDIyLS45OTcgMS4xMjItMS4xMjYuNzE0LS4xMjMgMS4zNTQuMTcgMS40NDQuNjYzem0wIDAiLz48L2c+PC9zdmc+",
+        "REST API":
+          "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGE3ZjZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik04IDUgMiAxMmw2IDdNMTYgNWw2IDctNiA3TTE0IDRsLTQgMTYiLz48L3N2Zz4=",
+      };
+      [
+        "React.js,Next.js,Node.js,REST API,Supabase",
+        "HTML,CSS,JavaScript,GitHub",
+      ].forEach((l, i) => {
+        const h = l
+          .split(",")
+          .map(
+            (n) =>
+              `<span><img src="${icons[n]}" alt="" width="18" height="18">${n}</span>`,
+          )
+          .join("");
+        document.querySelectorAll(".row")[i].innerHTML = h.repeat(8);
+      });
+      $("#projects").innerHTML += projects
+        .map(
+          (p, i) =>
+            `<article class="card" style="background:${p[4]};top:${90 + i * 18}px"><header><em>0${i + 1}</em><h3>${p[0]}</h3></header><div class="body"><a class="shot" href="${p[3]}" target="_blank" rel="noopener"><img src="p${i + 1}.webp" alt="${p[0]} preview" loading="lazy"></a><div><p>${p[1]}</p><ul>${p[2]
+              .split(", ")
+              .map((t) => `<li>${t}</li>`)
+              .join(
+                "",
+              )}</ul><a class="btn" href="${p[3]}" target="_blank" rel="noopener">Open live site</a></div></div></article>`,
+        )
+        .join("");
+      function move() {
+        const p = Math.min(1, Math.max(0, scrollY / (innerHeight * 0.9))),
+          b = document.querySelector(".bio");
+        b.style.translate = `0 ${(1 - p) * 100}svh`;
+        b.style.visibility = p > 0.02 ? "visible" : "hidden";
+        let c = "home";
+        document.querySelectorAll("[id]").forEach((s) => {
+          if (s.getBoundingClientRect().top < 200) c = s.id;
+        });
+        if (c == "about-m") c = "about";
+        document
+          .querySelectorAll("body>nav a")
+          .forEach((a) => a.classList.toggle("on", a.hash == "#" + c));
+      }
+      const cards = [...document.querySelectorAll(".card")],
+        calm = matchMedia("(prefers-reduced-motion: reduce)").matches,
+        now = cards.map(() => 0);
+      function tilt() {
+        cards.forEach((c, i) => {
+          const r = c.getBoundingClientRect(),
+            y = parseFloat(c.style.translate.split(" ")[1]) || 0,
+            top = r.top + r.height / 2 - c.offsetHeight / 2 - y,
+            stick = parseFloat(getComputedStyle(c).top),
+            goal = Math.min(
+              1,
+              Math.max(0, (top - stick) / (innerHeight - stick)),
+            );
+          now[i] += (goal - now[i]) * 0.08;
+          const t = now[i];
+          c.style.rotate = `${(i % 2 ? -1 : 1) * 7 * t}deg`;
+          c.style.translate = `0 ${60 * t}px`;
+          c.style.scale = 1 - 0.06 * t;
+        });
+        requestAnimationFrame(tilt);
+      }
+      if (!calm) tilt();
+      addEventListener("scroll", move);
+      addEventListener("resize", move);
+      move();
+      $("#share").onclick = async (e) => {
+        const b = e.currentTarget;
+        try {
+          if (navigator.share)
+            await navigator.share({
+              title: document.title,
+              url: location.href,
+            });
+          else {
+            await navigator.clipboard.writeText(location.href);
+            b.title = "Link copied";
+            b.textContent = "Copied";
+          }
+        } catch (_) {}
+      };
+      const nums = [...document.querySelectorAll(".stats b")].map((el) => ({
+        el,
+        end: parseInt(el.textContent),
+        plus: el.textContent.includes("+") ? "+" : "",
+      }));
+      if (
+        nums.length &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches
+      ) {
+        const set = (k) =>
+          nums.forEach(
+            (n) => (n.el.textContent = Math.round(n.end * k) + n.plus),
+          );
+        set(0);
+        const io = new IntersectionObserver(
+          (es) => {
+            if (!es.some((e) => e.isIntersecting)) return;
+            io.disconnect();
+            let t0;
+            requestAnimationFrame(function step(t) {
+              t0 ??= t;
+              const k = Math.min(1, (t - t0) / 1800);
+              set(1 - Math.pow(1 - k, 3));
+              if (k < 1) requestAnimationFrame(step);
+            });
+          },
+          { threshold: 0.5 },
+        );
+        io.observe(document.querySelector(".stats"));
+      }
+      const bioEl = document.querySelector(".bio"),
+        mob = document.querySelector(".about-m");
+      mob.insertAdjacentHTML("beforeend", bioEl.innerHTML);
+      document.querySelectorAll('body>nav a[href="#about"]').forEach((a) =>
+        a.addEventListener("click", (e) => {
+          if (matchMedia("(max-width:800px)").matches) {
+            e.preventDefault();
+            mob.scrollIntoView({ behavior: "smooth" });
+          }
+        }),
+      );
+    </script>
+  </body>
+</html>
