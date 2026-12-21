@@ -11,20 +11,19 @@ export const profile = {
 
 export const capabilities = [
   ["Front-end engineering", "Semantic HTML, modern CSS and JavaScript that stays fast on real devices. No bloat, no framework tax."],
+  ["Backend engineering", "REST APIs, SQL databases and authentication built with Node.js — clean server-side logic that stays simple, secure and easy to maintain."],
   ["Product design", "Interface systems, design tokens and component libraries that keep a product coherent as it grows."],
   ["Performance", "Sub-second loads, small payloads and Core Web Vitals that stay green after launch."],
   ["Prototyping", "Clickable prototypes in code, so decisions get made against something real."],
   ["Analytics and testing", "A/B experiments and honest measurement, so the design keeps improving after it ships."],
 ]
 
-export const skills = "HTML, CSS, JavaScript, Figma, design systems, prototyping, performance, accessibility"
+export const skills = "HTML, CSS, JavaScript, Node.js, REST APIs, SQL, Figma, design systems, prototyping, performance, accessibility"
 
 // Projects with a `url` are your real, live work.
 // Entries with `placeholder: true` are sample content: replace or delete them.
 export const projects: { title: string; kind: string; text: string; url?: string; placeholder?: boolean }[] = [
   { title: "Nike e-commerce interface", kind: "E-commerce, UI/UX", text: "A clean, minimal storefront inspired by Nike, with interactive product displays and a “Try the look” flow.", url: "https://e-commerce22353.netlify.app" },
-  { title: "Amit Hub", kind: "Web platform", text: "One place for sports, movies and anime. Pick a category and jump in.", url: "https://amit-ehub.netlify.app" },
-  { title: "Amit's Amazon", kind: "E-commerce, front-end", text: "A responsive storefront clone with product grids, cart state and a full checkout flow.", url: "https://amits-amazon.netlify.app" },
   { title: "Orbit analytics", kind: "Dashboard, design system", text: "A dashboard with reusable chart components and light and dark themes, built on shared design tokens.", placeholder: true },
   { title: "Fieldnotes", kind: "Progressive web app", text: "An offline-first notes app that is fully keyboard-driven and installs like a native app.", placeholder: true },
   { title: "Kaffe House", kind: "Website, ordering UI", text: "A café website with a menu, an online ordering flow and restrained motion.", placeholder: true },

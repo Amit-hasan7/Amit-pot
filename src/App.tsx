@@ -211,7 +211,7 @@ const Work = () => {
       <div className="cols">
         <div className="head ambient">
           <h2>{copy.workTitle[0]} <em>{copy.workTitle[1]}</em></h2>
-          <p className="lede-s">{live} are live today. More case studies are on the way.</p>
+          <p className="lede-s">{live} {live === 1 ? "is" : "are"} live today. More case studies are on the way.</p>
         </div>
         <ol className="works">
           {projects.map((p, i) => (
