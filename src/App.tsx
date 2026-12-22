@@ -1,12 +1,14 @@
 import { lazy, memo, Suspense, useEffect, useMemo, useState } from "react"
-import { capabilities, experience, profile, projects, skills } from "./data/content"
+import Me from "./Me"
+import Hi from "./Hi"
+import { capabilities, experience, profile, skills } from "./data/content"
 
 // All the words that live in App.tsx. Edit them here.
 const copy = {
   hello: "Hello, I'm",
   role: "Fullstack developer",
   lede: "I design and build web products that feel calm and run fast. Based in Dhaka, working with teams worldwide.",
-  hint: ["Move through the grass. Click the van or the tree. Scroll to end the day.", "Drag through the grass. Tap the van or the tree. Scroll to end the day."],
+  hint: ["Move through the grass. Click me, the van or the tree. Scroll to end the day.", "Drag through the grass. Tap me, the van or the tree. Scroll to end the day."],
   aboutTitle: "Less, but better",
   aboutSub: "my approach",
   about: [
@@ -135,7 +137,8 @@ const Nav = () => {
   return (
     <header className="nav">
       <nav className="links" aria-label="Sections">
-        {["about", "work", "contact"].map((id) => (
+        <a href="#me">about &amp; work</a>
+        {["contact"].map((id) => (
           <a key={id} href={`#${id}`} aria-current={active === id ? "true" : undefined}>{id}</a>
         ))}
       </nav>
@@ -155,6 +158,7 @@ const Hero = () => (
         <span className="name">{profile.name}</span>
       </h1>
       <p className="lede">{copy.lede}</p>
+      <a className="me-cta" href="#me">About me</a>
     </div>
     <p className="hint">
       <span className="hint-fine">{copy.hint[0]}</span>
@@ -204,37 +208,6 @@ const Craft = () => (
   </section>
 )
 
-const Work = () => {
-  const live = projects.filter((p) => p.url).length
-  return (
-    <section className="sec" id="work" data-nav="work">
-      <div className="cols">
-        <div className="head ambient">
-          <h2>{copy.workTitle[0]} <em>{copy.workTitle[1]}</em></h2>
-          <p className="lede-s">{live} {live === 1 ? "is" : "are"} live today. More case studies are on the way.</p>
-        </div>
-        <ol className="works">
-          {projects.map((p, i) => (
-            <li key={p.title}>
-              <span className="num" aria-hidden="true">{String(i + 1).padStart(2, "0")}.</span>
-              <div className="ambient">
-                <h3>{p.title}</h3>
-                <span className="kind">{p.kind}</span>
-                <p>{p.text}</p>
-                {p.url ? (
-                  <a className="visit" href={p.url} target="_blank" rel="noreferrer">Visit live site <span aria-hidden="true">↗</span></a>
-                ) : (
-                  <span className="visit soon">Live link soon</span>
-                )}
-              </div>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </section>
-  )
-}
-
 const Contact = () => (
   <section className="contact" id="contact" data-nav="contact">
     <div className="contact-in ambient">
@@ -270,10 +243,11 @@ export default function App() {
         <About />
         <Window>{copy.windows[0]}</Window>
         <Craft />
-        <Work />
         <Window>{copy.windows[1]}</Window>
         <Contact />
       </main>
+      <Hi />
+      <Me />
     </>
   )
 }

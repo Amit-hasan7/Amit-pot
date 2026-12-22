@@ -2929,13 +2929,33 @@ function runMeadow(host: HTMLDivElement, vn: HTMLCanvasElement, propsRef: { curr
 	let awake = 0; const wake = () => (awake = performance.now())
 	let tapStart: { id: number; x: number; y: number; moved: boolean } | null = null
 	let lastTap = { t: -1e9, x: 0, y: 0 }
+	const emit = (name: string, detail?: unknown) => window.dispatchEvent(new CustomEvent(name, { detail }))
+	let hoverAt = 0, hovering = false
+	const headAt = V3()
+	const emitHead = () => {
+		if (!charReady || !charMesh.visible) return
+		if (!charMesh.geometry.boundingBox) charMesh.geometry.computeBoundingBox()
+		charMesh.updateWorldMatrix(true, false)
+		headAt.set(0, charMesh.geometry.boundingBox!.max.y, 0).applyMatrix4(charMesh.matrixWorld).project(Xe)
+		const r = host.getBoundingClientRect()
+		emit("me:pos", { x: r.left + ((headAt.x + 1) / 2) * r.width, y: r.top + ((1 - headAt.y) / 2) * r.height })
+	}
+	const setHover = (on: boolean, x = 0, y = 0) => {
+		if (!on && !hovering) return
+		hovering = on; host.style.cursor = on ? "pointer" : ""
+		emit("me:hover", on ? { x, y } : null)
+	}
 	const onMove = (n: PointerEvent) => {
+		if (n.pointerType === "mouse" && performance.now() - hoverAt > 60) {
+			hoverAt = performance.now()
+			setHover(n.target instanceof HTMLCanvasElement && hitCharacter(n.clientX, n.clientY), n.clientX, n.clientY)
+		}
 		if (tapStart && n.pointerId === tapStart.id && Math.hypot(n.clientX - tapStart.x, n.clientY - tapStart.y) > 10) tapStart.moved = true
 		if (n.clientX === k.ptr.px && n.clientY === k.ptr.py && k.ptr.on) return
 		k.ptr.px = n.clientX; k.ptr.py = n.clientY; k.ptr.on = true; k.ptr.moved = true; rectDirty = true; wake()
 	}
 	const onLeave = () => {
-		k.ptr.on = false
+		k.ptr.on = false; setHover(false)
 	}
 	const tapAt = (x: number, y: number) => {
 		const act = propsRef.current.act
@@ -2955,7 +2975,7 @@ function runMeadow(host: HTMLDivElement, vn: HTMLCanvasElement, propsRef: { curr
 		}
 		// The character leans on the car, so he is tested before it. He does
 		// not zoom; a tap on him does nothing rather than toggling the car.
-		if (hitCharacter(x, y)) return
+		if (hitCharacter(x, y)) { setHover(false); emit("me:open", { x, y }); return }
 		if (hitVan(x, y)) {
 			le.manual = !le.manual
 			return
@@ -3166,6 +3186,7 @@ function runMeadow(host: HTMLDivElement, vn: HTMLCanvasElement, propsRef: { curr
 	// ── one frame ──
 	const ed = new THREE.Matrix4(); const sunTmp = V3(), fwdTmp = V3(); let lastShadow = -1
 	const step = (n: number) => {
+		emitHead()
 		const p = propsRef.current; k.time += n; const e = k.time; q.uTime.value = e; k.intro = Math.min(1, k.intro + n / 5.2)
 		if (p.day.scroll === "page" && scrollDirty) {
 			scrollDirty = false
