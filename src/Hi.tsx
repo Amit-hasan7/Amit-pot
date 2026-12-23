@@ -15,7 +15,9 @@ export default function Hi() {
       const el = ref.current!, p = (e as CustomEvent<{ x: number; y: number }>).detail
       const half = el.offsetWidth / 2
       const x = Math.min(innerWidth - half - 8, Math.max(half + 8, p.x))
-      el.style.transform = `translate(${x - half}px, ${Math.max(70, p.y - el.offsetHeight - 14)}px)`
+      // Never cover the hero text or button.
+      const above = document.querySelector(".me-cta")?.getBoundingClientRect().bottom || document.querySelector(".hero .lede")?.getBoundingClientRect().bottom || 62
+      el.style.transform = `translate(${x - half}px, ${Math.max(above + 8, p.y - el.offsetHeight - 14)}px)`
       el.style.visibility = "visible"
     }
     addEventListener("me:pos", move)

@@ -78,3 +78,23 @@
 .hi{transition:opacity .3s,visibility .3s}
 .hi.gone{opacity:0;visibility:hidden!important;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.me .bento a,.me .frame,.me .c-photo img,.me .stack{animation:none}.hi{transition:none}}
+
+/* Dock highlight and swipe hint */
+.me .dock button[aria-current]{background:var(--cream);color:var(--card)}
+.me .swipe{display:none}
+@media(max-width:760px){
+  .me-cta{display:none}
+  .hi{font-size:1.05rem;padding:.35rem .8rem}
+  .me{gap:.6rem}
+  .me .me-track{gap:8px;padding:0 10vw;scroll-padding:0}
+  .me .me-track section{flex:0 0 80vw;padding:14px 8px 24px}
+  .me .me-track .c-photo{display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .me .c-photo img{width:100%;height:auto;max-height:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;animation:none;box-shadow:0 10px 24px -8px #0004}
+  .me .swipe{display:block;align-self:center;min-height:36px;border:0;background:none;font-size:.85rem;color:var(--mute);transition:opacity .3s}
+  .me .swipe span{display:inline-block;animation:nudge 1.2s ease-in-out infinite}
+  .me .swipe.gone{opacity:0;visibility:hidden}
+  .me .dock{width:calc(100% - 1rem);gap:2px;padding:4px}
+  .me .dock button{flex:1 1 auto;min-width:0;padding:0 .2rem;font-size:.75rem;box-shadow:none}
+}
+@keyframes nudge{50%{transform:translateX(6px)}}
+@media(prefers-reduced-motion:reduce){.me .swipe span{animation:none}}

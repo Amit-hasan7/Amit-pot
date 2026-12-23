@@ -57,6 +57,16 @@ export default function Me() {
   const [peek, setPeek] = useState<Pt | null>(null)
   const [from, setFrom] = useState<Pt>({ x: innerWidth / 2, y: innerHeight / 2 })
   const track = useRef<HTMLDivElement>(null)
+  const [at, setAt] = useState("m-hi")
+  const [moved, setMoved] = useState(false)
+  // Which card is in view, for the dock highlight and the swipe hint.
+  const seen = () => {
+    const el = track.current!, mid = el.getBoundingClientRect().left + el.clientWidth / 2
+    const off = (s: Element) => { const r = s.getBoundingClientRect(); return Math.abs(r.left + r.width / 2 - mid) }
+    const near = [...el.children].sort((a, b) => off(a) - off(b))[0]
+    setMoved(el.scrollLeft > 24)
+    setAt(el.scrollLeft > 24 ? near.id || "m-hi" : "m-hi")
+  }
   const close = useRef<HTMLButtonElement>(null)
   const shut = () => { history.replaceState(null, "", location.pathname + location.search); setOpen(false) }
 
@@ -70,6 +80,7 @@ export default function Me() {
 
   useEffect(() => {
     if (!open) return
+    setAt("m-hi"); setMoved(false)
     const el = track.current!
     document.documentElement.style.overflow = "hidden"
     close.current?.focus()
@@ -98,7 +109,7 @@ export default function Me() {
     return () => { stop(); document.documentElement.style.overflow = ""; removeEventListener("keydown", key); removeEventListener("pointerdown", stop); el.removeEventListener("wheel", wheel) }
   }, [open])
 
-  const go = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", inline: "start", block: "nearest" })
+  const go = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", inline: innerWidth <= 760 ? "center" : "start", block: "nearest" })
   const links = [["Email", `mailto:${profile.email}`], ["WhatsApp", profile.whatsapp], ...profile.socials]
 
   return (
@@ -113,9 +124,9 @@ export default function Me() {
         <div className="me" data-theme={theme} role="dialog" aria-modal="true" aria-label="About Amit" style={{ ["--x" as string]: `${from.x}px`, ["--y" as string]: `${from.y}px` }}>
           <button ref={close} className="me-x" onClick={shut}>Close</button>
           <ThemeButton theme={theme} flip={flip} className="me-theme" />
-          <div className="me-track" ref={track}>
+          <div className="me-track" ref={track} onScroll={seen}>
             <section id="m-hi" className="c-photo"><img src="/amit.webp" alt={profile.name} /></section>
-            <section className="c-bio">
+            <section id="m-bio" className="c-bio">
               <h2>{profile.name}</h2>
               <p className="big-p">I design and build web products that feel calm and run fast.</p>
               <p>I’m a fullstack developer based in Dhaka. I work from database and APIs all the way to the last pixel of the interface.</p>
@@ -146,9 +157,10 @@ export default function Me() {
               <Reel />
             </section>
           </div>
+          <button className={moved ? "swipe gone" : "swipe"} onClick={() => go("m-bio")}>Swipe for more <span aria-hidden="true">→</span></button>
           <nav className="dock" aria-label="About sections">
             <button onClick={shut}>Meadow</button>
-            {[["m-hi", "Me"], ["m-contact", "Contact"], ["m-work", "Work"], ["m-moments", "Moments"], ["m-films", "Films"]].map(([id, n]) => <button key={id} onClick={() => go(id)}>{n}</button>)}
+            {[["m-hi", "Me"], ["m-contact", "Contact"], ["m-work", "Work"], ["m-moments", "Moments"], ["m-films", "Films"]].map(([id, n]) => <button key={id} aria-current={(at === "m-bio" ? "m-hi" : at) === id ? "true" : undefined} onClick={() => go(id)}>{n}</button>)}
           </nav>
         </div>
       )}
