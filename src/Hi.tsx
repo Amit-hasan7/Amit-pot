@@ -15,9 +15,13 @@ export default function Hi() {
       const el = ref.current!, p = (e as CustomEvent<{ x: number; y: number }>).detail
       const half = el.offsetWidth / 2
       const x = Math.min(innerWidth - half - 8, Math.max(half + 8, p.x))
-      // Never cover the hero text or button.
-      const above = document.querySelector(".me-cta")?.getBoundingClientRect().bottom || document.querySelector(".hero .lede")?.getBoundingClientRect().bottom || 62
-      el.style.transform = `translate(${x - half}px, ${Math.max(above + 8, p.y - el.offsetHeight - 14)}px)`
+      // Move down only if the bubble would really cover the hero text or button.
+      let y = Math.max(70, p.y - el.offsetHeight - 14)
+      for (const t of document.querySelectorAll(".me-cta, .hero .lede")) {
+        const r = t.getBoundingClientRect()
+        if (r.width && x - half < r.right && x + half > r.left && y < r.bottom + 8 && y + el.offsetHeight > r.top) y = r.bottom + 8
+      }
+      el.style.transform = `translate(${x - half}px, ${y}px)`
       el.style.visibility = "visible"
     }
     addEventListener("me:pos", move)
